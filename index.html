@@ -83,7 +83,8 @@
     .hero h1 span { display: block; color: var(--gold); font-style: italic; }
     .hero-copy { max-width: 520px; margin-bottom: 30px; color: #cfcdc7; font-size: clamp(.94rem, 1.3vw, 1.1rem); }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
-    .hero-messengers { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 22px; }
+    .hero-contact { width: fit-content; max-width: 100%; margin-top: 22px; padding: 10px 14px; background: #101112; }
+    .hero-messengers { display: flex; flex-wrap: wrap; gap: 20px; }
     .hero-messengers a { color: #e8e5de; font-size: .73rem; text-decoration-color: rgba(211,180,119,.6); text-underline-offset: 4px; }
     .hero-messengers a:hover { color: var(--gold); }
     .hero-note { display: flex; align-items: center; gap: 10px; margin-top: 48px; color: #d0cdc5; font-size: .67rem; letter-spacing: .12em; text-transform: uppercase; }
@@ -225,7 +226,7 @@
       .hero-copy { max-width: 460px; font-size: .9rem; }
       .hero-actions { max-width: 390px; }
       .hero-actions .button { flex: 1; padding-inline: 12px; font-size: .65rem; }
-      .hero-messengers { margin-top: 17px; }
+      .hero-contact { margin-top: 17px; }
       .hero-note { margin-top: 30px; font-size: .58rem; }
       .orb { width: 110px; top: 12%; right: 8%; opacity: .55; }
       .room-label { right: 14px; bottom: 28px; font-size: .58rem; }
@@ -288,11 +289,13 @@
             <a class="button" href="#contact">Замовити сервіс <span aria-hidden="true">↗</span></a>
             <a class="button button--quiet" href="tel:+380632805829">Зателефонувати</a>
           </div>
-          <div class="hero-messengers" aria-label="Швидкий зв'язок">
-            <a href="https://t.me/+380632805829" target="_blank" rel="noopener noreferrer">Telegram ↗</a>
-            <a href="viber://chat?number=%2B380632805829">Viber ↗</a>
+          <div class="hero-contact">
+            <div class="hero-messengers" aria-label="Швидкий зв'язок">
+              <a href="https://t.me/+380632805829" target="_blank" rel="noopener noreferrer">Telegram ↗</a>
+              <a href="viber://chat?number=%2B380632805829">Viber ↗</a>
+            </div>
+            <div class="hero-note">Особливий догляд. Абсолютна делікатність.</div>
           </div>
-          <div class="hero-note">Особливий догляд. Абсолютна делікатність.</div>
         </div>
       </div>
       <a class="hero-scroll" href="#philosophy">Відкрити Aura</a>
