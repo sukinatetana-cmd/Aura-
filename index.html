@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101112">
-  <meta name="description" content="Aura Luxury Cleaning — приватний преміальний клінінг у Кременчуці. Делікатний догляд за будинками, пентхаусами та інтер’єрами.">
+  <meta name="description" content="Aura Luxury Cleaning — приватний преміальний клінінг у Кременчуці, Горішніх Плавнях і Власівці. Делікатний догляд за будинками, пентхаусами та інтер’єрами.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://aura.cx.ua/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="uk_UA">
   <meta property="og:title" content="Aura Luxury Cleaning — Кременчук">
-  <meta property="og:description" content="Бездоганність, яку ви відчуваєте. Приватний клінінг у Кременчуці.">
+  <meta property="og:description" content="Бездоганність, яку ви відчуваєте. Приватний клінінг у Кременчуці, Горішніх Плавнях і Власівці.">
   <meta property="og:url" content="https://aura.cx.ua/">
   <title>Aura Luxury Cleaning — люксовий клінінг у Кременчуці</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -58,8 +58,8 @@
     .button--small { min-height: 42px; padding: 9px 16px; }
     .text-link { color: var(--gold-light); text-decoration-color: var(--gold); text-underline-offset: 5px; }
 
-    .header { position: fixed; z-index: 20; inset: 0 0 auto; border-bottom: 1px solid transparent; transition: background .25s, border-color .25s; }
-    .header.scrolled, .header.menu-active { border-color: var(--line); background: rgba(16, 17, 18, .92); backdrop-filter: blur(18px); }
+    .header { position: fixed; z-index: 20; inset: 0 0 auto; border-bottom: 1px solid transparent; background: #101112; transition: background .25s, border-color .25s; }
+    .header.scrolled, .header.menu-active { border-color: var(--line); background: #101112; }
     .nav { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
     .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; font-size: .78rem; font-weight: 700; letter-spacing: .18em; }
     .brand-mark { width: 39px; height: 39px; display: grid; place-items: center; border: 1px solid var(--gold); color: var(--gold); font: 500 1.65rem/1 var(--serif); }
@@ -88,7 +88,7 @@
     .hero-messengers a:hover { color: var(--gold); }
     .hero-note { display: flex; align-items: center; gap: 10px; margin-top: 48px; color: #d0cdc5; font-size: .67rem; letter-spacing: .12em; text-transform: uppercase; }
     .hero-note::before { width: 42px; height: 1px; background: var(--gold); content: ""; }
-    .orb { position: absolute; z-index: 0; width: clamp(130px, 19vw, 260px); aspect-ratio: 1; top: 26%; right: 18%; border: 1px solid rgba(255,255,255,.55); border-radius: 50%; background: radial-gradient(circle at 30% 25%, rgba(255,255,255,.95), rgba(235,222,193,.8) 11%, rgba(211,180,119,.33) 27%, rgba(19,20,20,.08) 57%, rgba(255,255,255,.42) 60%, rgba(20,21,21,.08) 65%); box-shadow: inset -18px -24px 40px rgba(0,0,0,.7), inset 12px 12px 32px rgba(255,255,255,.42), 0 0 70px rgba(211,180,119,.22); transform: translate3d(var(--orb-x, 0), var(--orb-y, 0), 0); transition: transform .18s ease-out; animation: orb-float 7s ease-in-out infinite; }
+    .orb { position: absolute; z-index: 0; width: clamp(130px, 19vw, 260px); aspect-ratio: 1; top: 16%; right: 7%; border: 1px solid rgba(255,255,255,.55); border-radius: 50%; background: radial-gradient(circle at 30% 25%, rgba(255,255,255,.95), rgba(235,222,193,.8) 11%, rgba(211,180,119,.33) 27%, rgba(19,20,20,.08) 57%, rgba(255,255,255,.42) 60%, rgba(20,21,21,.08) 65%); box-shadow: inset -18px -24px 40px rgba(0,0,0,.7), inset 12px 12px 32px rgba(255,255,255,.42), 0 0 70px rgba(211,180,119,.22); transform: translate3d(var(--orb-x, 0), var(--orb-y, 0), 0); transition: transform .18s ease-out; animation: orb-float 7s ease-in-out infinite; }
     .orb::after { position: absolute; width: 35%; height: 1px; top: 19%; left: 18%; background: linear-gradient(90deg, transparent, white, transparent); transform: rotate(-35deg); content: ""; }
     .hero-scroll { position: absolute; right: 30px; bottom: 38px; color: var(--gold-light); font-size: .62rem; letter-spacing: .2em; text-decoration: none; text-transform: uppercase; writing-mode: vertical-rl; }
     .hero-scroll::after { width: 1px; height: 38px; display: inline-block; margin: 12px auto 0; background: var(--gold); content: ""; }
@@ -160,7 +160,7 @@
     .room::after { width: 44%; height: 100%; top: -25%; right: -44%; transform: skewY(48deg); }
     .room-window { position: absolute; z-index: 1; width: 32%; height: 36%; top: 15%; left: 26%; border: 1px solid var(--gold); background: linear-gradient(140deg, rgba(255,255,255,.36), rgba(211,180,119,.08)); }
     .room-light { position: absolute; width: 70px; height: 70px; top: 20%; right: 19%; border-radius: 50%; background: var(--gold); filter: blur(45px); opacity: .35; }
-    .room-label { position: absolute; right: 20px; bottom: 18px; color: var(--gold-light); font-size: .62rem; letter-spacing: .17em; text-transform: uppercase; }
+    .room-label { position: absolute; right: 20px; bottom: 28px; color: var(--gold-light); font-size: .62rem; letter-spacing: .17em; text-transform: uppercase; }
     .config-copy > p { color: var(--muted); }
     .config-fields { display: grid; gap: 22px; margin-top: 28px; }
     .config-fields label { display: flex; justify-content: space-between; gap: 14px; margin-bottom: 10px; color: #e8e5de; font-size: .78rem; }
@@ -208,7 +208,7 @@
       .nav-links { gap: 15px; }
       .nav-links a { font-size: .6rem; }
       .service-grid { grid-template-columns: repeat(2, 1fr); }
-      .orb { right: 10%; opacity: .8; }
+      .orb { right: 6%; opacity: .65; }
     }
     @media (max-width: 760px) {
       html { scroll-padding-top: 72px; }
@@ -233,7 +233,8 @@
       .hero-actions .button { flex: 1; padding-inline: 12px; font-size: .65rem; }
       .hero-messengers { margin-top: 17px; }
       .hero-note { margin-top: 30px; font-size: .58rem; }
-      .orb { width: 130px; top: 17%; right: 13%; }
+      .orb { width: 110px; top: 12%; right: 8%; opacity: .55; }
+      .room-label { right: 14px; bottom: 28px; font-size: .58rem; }
       .hero-scroll { display: none; }
       .proof-grid { grid-template-columns: 1fr; padding-block: 4px; }
       .proof-item { min-height: 74px; padding: 13px 4px; }
@@ -290,7 +291,7 @@
           <h1 id="hero-title">Aura<span>Luxury</span></h1>
           <p class="hero-copy">Бездоганність, яку ви відчуваєте. Делікатний клінінг для приватних резиденцій, дизайнерських інтер’єрів і просторів, що заслуговують на особливу увагу.</p>
           <div class="hero-actions">
-            <a class="button" href="#contact">Замовити приватний сервіс <span aria-hidden="true">↗</span></a>
+            <a class="button" href="#contact">Замовити сервіс <span aria-hidden="true">↗</span></a>
             <a class="button button--quiet" href="tel:+380632805829">Зателефонувати</a>
           </div>
           <div class="hero-messengers" aria-label="Швидкий зв'язок">
@@ -426,7 +427,7 @@
             <a href="https://t.me/+380632805829" target="_blank" rel="noopener noreferrer">Написати в Telegram ↗</a>
             <a href="viber://chat?number=%2B380632805829">Написати у Viber ↗</a>
           </div>
-          <div class="contact-city"><strong>Місто обслуговування</strong>Кременчук та околиці — за попереднім узгодженням.</div>
+          <div class="contact-city"><strong>Міста обслуговування</strong>Кременчук, Горішні Плавні та Власівка — за попереднім узгодженням.</div>
           <div class="map-wrap">
             <iframe title="Карта міста Кременчук" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.openstreetmap.org/export/embed.html?bbox=33.34%2C49.02%2C33.50%2C49.12&layer=mapnik&marker=49.068%2C33.420"></iframe>
           </div>
