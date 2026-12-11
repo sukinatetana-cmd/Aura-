@@ -1,214 +1,260 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="uk">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f8f5ef">
-  <title>Aura Luxury Cleaning — преміальне прибирання оселі</title>
-  <meta name="description" content="Aura Luxury Cleaning — делікатне професійне прибирання квартир і будинків у Києві. Телефон: +380 63 280 58 29.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101112">
+  <meta name="description" content="Aura Luxury Cleaning — приватний преміальний клінінг у Кременчуці. Делікатний догляд за будинками, пентхаусами та інтер’єрами.">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="http://aura.cx.ua/">
+  <link rel="canonical" href="https://aura.cx.ua/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="uk_UA">
-  <meta property="og:title" content="Aura Luxury Cleaning">
-  <meta property="og:description" content="Чистота, що відчувається. Преміальне прибирання оселі.">
-  <meta property="og:url" content="http://aura.cx.ua/">
-  <meta property="og:image" content="https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Aura Luxury Cleaning">
-  <meta name="twitter:description" content="Преміальне прибирання оселі у Києві та області.">
-  <meta name="twitter:image" content="https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg">
+  <meta property="og:title" content="Aura Luxury Cleaning — Кременчук">
+  <meta property="og:description" content="Бездоганність, яку ви відчуваєте. Приватний клінінг у Кременчуці.">
+  <meta property="og:url" content="https://aura.cx.ua/">
+  <title>Aura Luxury Cleaning — люксовий клінінг у Кременчуці</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://images.pexels.com">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --ivory: #f8f5ef;
-      --paper: #fffdf9;
-      --ink: #25231f;
-      --muted: #746f66;
-      --gold: #c7a878;
-      --gold-dark: #91734a;
-      --sand: #ece5d9;
-      --line: rgba(61, 54, 43, .12);
+      color-scheme: dark;
+      --ink: #f7f5f0;
+      --muted: #aaa8a1;
+      --gold: #d3b477;
+      --gold-light: #ead9b5;
+      --bg: #101112;
+      --panel: #17191a;
+      --panel-light: #1d1f20;
+      --line: rgba(234, 217, 181, .19);
       --serif: "Cormorant Garamond", Georgia, serif;
-      --sans: "Manrope", system-ui, sans-serif;
-      --shadow: 0 24px 70px rgba(58, 49, 37, .12);
+      --sans: "Manrope", Arial, sans-serif;
+      --container: 1180px;
     }
 
     *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 82px; }
-    body { margin: 0; color: var(--ink); background: var(--ivory); font: 16px/1.7 var(--sans); -webkit-font-smoothing: antialiased; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.7 var(--sans); -webkit-font-smoothing: antialiased; }
     body.menu-open { overflow: hidden; }
-    img { max-width: 100%; display: block; }
+    img { display: block; max-width: 100%; }
     a { color: inherit; }
-    button, input, textarea, select { font: inherit; }
-    button { cursor: pointer; }
-    :focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
-    .container { width: min(1180px, calc(100% - 48px)); margin-inline: auto; }
+    button, input, select, textarea { font: inherit; }
+    button { color: inherit; }
+    :focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+    ::selection { color: var(--bg); background: var(--gold-light); }
+    .container { width: min(var(--container), calc(100% - 48px)); margin-inline: auto; }
     .section { padding-block: 112px; }
-    .eyebrow { display: inline-flex; align-items: center; gap: 12px; color: var(--gold-dark); font-size: .72rem; line-height: 1.2; font-weight: 700; letter-spacing: .19em; text-transform: uppercase; }
-    .eyebrow::before { content: ""; width: 34px; height: 1px; background: currentColor; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 12px; color: var(--gold); font-size: .68rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
+    .eyebrow::before { width: 32px; height: 1px; background: currentColor; content: ""; }
     h1, h2, h3, p { margin-top: 0; }
-    h1, h2, h3 { font-family: var(--serif); font-weight: 500; }
-    h2 { margin: 16px 0 18px; font-size: clamp(2.5rem, 5vw, 4.1rem); line-height: .98; letter-spacing: -.035em; }
-    .button { min-height: 54px; display: inline-flex; align-items: center; justify-content: center; gap: 12px; padding: 14px 24px; border: 1px solid var(--ink); background: var(--ink); color: #fff; text-decoration: none; font-size: .84rem; font-weight: 700; letter-spacing: .04em; transition: transform .25s ease, background .25s ease, border-color .25s ease, box-shadow .25s ease; }
-    .button:hover { transform: translateY(-3px); background: var(--gold-dark); border-color: var(--gold-dark); box-shadow: 0 14px 34px rgba(58, 49, 37, .16); }
-    .button--gold { background: var(--gold); border-color: var(--gold); color: var(--ink); }
-    .button--outline { background: transparent; color: var(--ink); }
+    h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
+    h2 { margin: 18px 0; font-size: clamp(2.8rem, 5.2vw, 5rem); line-height: .96; letter-spacing: -.035em; }
+    .muted { color: var(--muted); }
+    .button { min-height: 52px; display: inline-flex; align-items: center; justify-content: center; gap: 12px; padding: 13px 22px; border: 1px solid var(--gold); background: var(--gold); color: #141414; text-decoration: none; font-size: .75rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; transition: background .25s, color .25s, transform .25s, box-shadow .25s; }
+    .button:hover { transform: translateY(-2px); background: var(--gold-light); box-shadow: 0 12px 32px rgba(211, 180, 119, .18); }
+    .button--quiet { background: transparent; color: var(--ink); }
+    .button--quiet:hover { color: var(--bg); }
+    .button--small { min-height: 42px; padding: 9px 16px; }
+    .text-link { color: var(--gold-light); text-decoration-color: var(--gold); text-underline-offset: 5px; }
 
-    .header { position: fixed; z-index: 30; inset: 0 0 auto; border-bottom: 1px solid transparent; transition: background .25s, border-color .25s, box-shadow .25s; }
-    .header.scrolled { background: rgba(248, 245, 239, .94); border-color: var(--line); box-shadow: 0 8px 30px rgba(58, 49, 37, .05); backdrop-filter: blur(16px); }
-    .nav { height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; font-size: .78rem; line-height: 1.15; font-weight: 700; letter-spacing: .16em; }
-    .brand-mark { width: 40px; aspect-ratio: 1; display: grid; place-items: center; border: 1px solid var(--gold); color: var(--gold-dark); font: 600 1.55rem/1 var(--serif); }
-    .brand span:last-child { display: grid; gap: 3px; }
-    .brand small { color: var(--muted); font-size: .58rem; font-weight: 600; letter-spacing: .24em; }
-    .nav-links { display: flex; align-items: center; gap: clamp(18px, 2.5vw, 34px); margin: 0; padding: 0; list-style: none; }
-    .nav-links a { position: relative; text-decoration: none; color: var(--ink); font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
-    .nav-links a::after { content: ""; position: absolute; left: 0; right: 100%; bottom: -7px; height: 1px; background: var(--gold-dark); transition: right .25s; }
-    .nav-links a:hover::after { right: 0; }
-    .nav-phone { min-height: 44px; padding-inline: 18px; }
-    .menu-toggle { display: none; width: 44px; height: 44px; border: 1px solid var(--line); background: transparent; color: var(--ink); }
+    .header { position: fixed; z-index: 20; inset: 0 0 auto; border-bottom: 1px solid transparent; transition: background .25s, border-color .25s; }
+    .header.scrolled, .header.menu-active { border-color: var(--line); background: rgba(16, 17, 18, .92); backdrop-filter: blur(18px); }
+    .nav { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; font-size: .78rem; font-weight: 700; letter-spacing: .18em; }
+    .brand-mark { width: 39px; height: 39px; display: grid; place-items: center; border: 1px solid var(--gold); color: var(--gold); font: 500 1.65rem/1 var(--serif); }
+    .brand-name { display: grid; line-height: 1.2; }
+    .brand-name small { margin-top: 4px; color: var(--muted); font-size: .54rem; letter-spacing: .24em; }
+    .nav-right, .nav-links { display: flex; align-items: center; gap: clamp(16px, 2.4vw, 32px); }
+    .nav-links { margin: 0; padding: 0; list-style: none; }
+    .nav-links a { color: #e6e3dc; font-size: .67rem; font-weight: 600; letter-spacing: .1em; text-decoration: none; text-transform: uppercase; transition: color .2s; }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-city { display: block; color: var(--gold-light); font-size: .58rem; letter-spacing: .13em; text-align: right; text-transform: uppercase; }
+    .nav-phone { color: var(--ink); font-size: .78rem; font-weight: 700; text-decoration: none; white-space: nowrap; }
+    .menu-toggle { display: none; width: 44px; height: 44px; border: 1px solid var(--line); background: transparent; font-size: 1.2rem; }
 
-    .hero { min-height: 760px; height: min(900px, 100svh); position: relative; display: grid; align-items: center; overflow: hidden; isolation: isolate; background: #ddd4c5; perspective: 1200px; }
-    .hero-bg { position: absolute; z-index: -5; inset: -8%; background: url("https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?auto=compress&cs=tinysrgb&w=2400") center/cover no-repeat; transform: scale(1.05); will-change: transform; }
-    .hero::before { content: ""; position: absolute; z-index: -4; inset: 0; background: linear-gradient(90deg, rgba(248,245,239,.98) 0%, rgba(248,245,239,.9) 35%, rgba(248,245,239,.36) 65%, rgba(248,245,239,.05) 100%); }
-    .hero::after { content: ""; position: absolute; z-index: -3; width: 620px; aspect-ratio: 1; right: 8%; bottom: -34%; border: 1px solid rgba(255,255,255,.42); border-radius: 50%; box-shadow: 0 0 0 70px rgba(255,255,255,.07), 0 0 0 140px rgba(255,255,255,.05); transform: translate3d(var(--orb-x, 0), var(--orb-y, 0), 0); transition: transform .2s linear; }
-    .hero-content { width: min(650px, 58%); padding-top: 82px; position: relative; z-index: 2; transform: translateZ(40px); }
-    .hero h1 { margin: 22px 0 22px; font-size: clamp(4rem, 7.6vw, 7.2rem); line-height: .84; letter-spacing: -.055em; }
-    .hero h1 em { display: block; color: var(--gold-dark); font-weight: 400; }
-    .hero-copy { max-width: 540px; margin-bottom: 30px; color: #625d54; font-size: 1.05rem; }
+    .hero { min-height: 760px; min-height: max(720px, 100svh); position: relative; display: grid; align-items: center; overflow: hidden; isolation: isolate; background: #17191a; }
+    .hero-image { position: absolute; z-index: -3; inset: 0; background: url("https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?auto=compress&cs=tinysrgb&w=2200") center 52% / cover no-repeat; transform: scale(1.04); animation: hero-arrive 1.2s ease-out both; }
+    .hero::before { position: absolute; z-index: -2; inset: 0; background: linear-gradient(90deg, rgba(10,11,12,.98) 0%, rgba(10,11,12,.88) 43%, rgba(10,11,12,.43) 75%, rgba(10,11,12,.34) 100%), linear-gradient(0deg, rgba(10,11,12,.7), transparent 38%); content: ""; }
+    .hero::after { position: absolute; z-index: -1; width: min(60vw, 720px); aspect-ratio: 1; right: 3%; top: 16%; border: 1px solid rgba(234,217,181,.18); border-radius: 50%; box-shadow: 0 0 0 56px rgba(234,217,181,.025), 0 0 0 112px rgba(234,217,181,.02); transform: translate3d(var(--ring-x, 0), var(--ring-y, 0), 0); transition: transform .2s linear; content: ""; }
+    .hero-content { width: min(720px, 72%); padding-top: 92px; position: relative; z-index: 1; }
+    .hero-kicker { color: var(--gold-light); font-size: .68rem; font-weight: 700; letter-spacing: .19em; text-transform: uppercase; }
+    .hero h1 { margin: 24px 0; font-size: clamp(4.5rem, 9.5vw, 9.4rem); line-height: .78; letter-spacing: -.055em; }
+    .hero h1 span { display: block; color: var(--gold); font-style: italic; }
+    .hero-copy { max-width: 520px; margin-bottom: 30px; color: #cfcdc7; font-size: clamp(.94rem, 1.3vw, 1.1rem); }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
-    .hero-stats { display: flex; gap: 28px; margin-top: 48px; }
-    .hero-stat { display: grid; gap: 2px; padding-right: 28px; border-right: 1px solid var(--line); }
-    .hero-stat:last-child { border-right: 0; }
-    .hero-stat strong { font: 500 1.55rem/1 var(--serif); }
-    .hero-stat span { color: var(--muted); font-size: .68rem; letter-spacing: .06em; text-transform: uppercase; }
-    .floating-card { position: absolute; z-index: 1; right: 5.5%; bottom: 11%; width: 220px; padding: 19px; background: rgba(255,253,249,.88); border: 1px solid rgba(255,255,255,.72); box-shadow: var(--shadow); backdrop-filter: blur(12px); transform: translate3d(var(--card-x, 0), var(--card-y, 0), 70px) rotate(-2deg); will-change: transform; }
-    .floating-card::before { content: ""; width: 36px; height: 36px; display: block; margin-bottom: 12px; border: 1px solid var(--gold); border-radius: 50%; background: radial-gradient(circle, var(--gold) 0 3px, transparent 4px); }
-    .floating-card strong { display: block; font: 500 1.35rem/1.15 var(--serif); }
-    .floating-card span { color: var(--muted); font-size: .72rem; }
-    .float-sphere { position: absolute; z-index: 1; border-radius: 50%; pointer-events: none; will-change: transform; }
-    .sphere-one { width: 86px; aspect-ratio: 1; right: 34%; top: 18%; background: radial-gradient(circle at 32% 28%, #fff 0, #ded3bf 28%, #bda98a 70%, #8d795b 100%); box-shadow: 0 24px 38px rgba(82,68,48,.18); transform: translate3d(var(--s1-x, 0), var(--s1-y, 0), 80px); }
-    .sphere-two { width: 34px; aspect-ratio: 1; right: 7%; top: 23%; background: radial-gradient(circle at 32% 28%, #fff 0, #e5dac7 35%, #baa78a 100%); box-shadow: 0 12px 24px rgba(82,68,48,.16); transform: translate3d(var(--s2-x, 0), var(--s2-y, 0), 100px); }
+    .hero-messengers { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 22px; }
+    .hero-messengers a { color: #e8e5de; font-size: .73rem; text-decoration-color: rgba(211,180,119,.6); text-underline-offset: 4px; }
+    .hero-messengers a:hover { color: var(--gold); }
+    .hero-note { display: flex; align-items: center; gap: 10px; margin-top: 48px; color: #d0cdc5; font-size: .67rem; letter-spacing: .12em; text-transform: uppercase; }
+    .hero-note::before { width: 42px; height: 1px; background: var(--gold); content: ""; }
+    .orb { position: absolute; z-index: 0; width: clamp(130px, 19vw, 260px); aspect-ratio: 1; top: 26%; right: 18%; border: 1px solid rgba(255,255,255,.55); border-radius: 50%; background: radial-gradient(circle at 30% 25%, rgba(255,255,255,.95), rgba(235,222,193,.8) 11%, rgba(211,180,119,.33) 27%, rgba(19,20,20,.08) 57%, rgba(255,255,255,.42) 60%, rgba(20,21,21,.08) 65%); box-shadow: inset -18px -24px 40px rgba(0,0,0,.7), inset 12px 12px 32px rgba(255,255,255,.42), 0 0 70px rgba(211,180,119,.22); transform: translate3d(var(--orb-x, 0), var(--orb-y, 0), 0); transition: transform .18s ease-out; animation: orb-float 7s ease-in-out infinite; }
+    .orb::after { position: absolute; width: 35%; height: 1px; top: 19%; left: 18%; background: linear-gradient(90deg, transparent, white, transparent); transform: rotate(-35deg); content: ""; }
+    .hero-scroll { position: absolute; right: 30px; bottom: 38px; color: var(--gold-light); font-size: .62rem; letter-spacing: .2em; text-decoration: none; text-transform: uppercase; writing-mode: vertical-rl; }
+    .hero-scroll::after { width: 1px; height: 38px; display: inline-block; margin: 12px auto 0; background: var(--gold); content: ""; }
 
-    .trust { background: var(--paper); border-block: 1px solid var(--line); }
-    .trust-grid { display: grid; grid-template-columns: repeat(3, 1fr); }
-    .trust-item { min-height: 118px; display: flex; align-items: center; gap: 16px; padding: 20px 30px; }
-    .trust-item + .trust-item { border-left: 1px solid var(--line); }
-    .trust-num { color: var(--gold-dark); font: 500 1.8rem/1 var(--serif); }
-    .trust-item strong { display: block; font-size: .88rem; }
-    .trust-item span:last-child { color: var(--muted); font-size: .76rem; }
+    .proof { border-block: 1px solid var(--line); background: #141617; }
+    .proof-grid { display: grid; grid-template-columns: repeat(3, 1fr); }
+    .proof-item { min-height: 108px; display: flex; align-items: center; gap: 16px; padding: 22px 30px; }
+    .proof-item + .proof-item { border-left: 1px solid var(--line); }
+    .proof-no { color: var(--gold); font: 500 2rem/1 var(--serif); }
+    .proof-item strong, .proof-item small { display: block; }
+    .proof-item strong { font-size: .78rem; }
+    .proof-item small { color: var(--muted); font-size: .68rem; }
 
-    .about-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(50px, 8vw, 110px); align-items: center; }
-    .about-photo { height: 560px; position: relative; background: url("https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=1400") center/cover no-repeat; }
-    .about-photo::before { content: ""; position: absolute; inset: 20px -20px -20px 20px; z-index: -1; border: 1px solid var(--gold); }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(52px, 9vw, 120px); align-items: center; }
+    .about-visual { min-height: 540px; position: relative; background: url("https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=1300") center / cover no-repeat; }
+    .about-visual::before { position: absolute; inset: 18px -18px -18px 18px; z-index: -1; border: 1px solid var(--gold); content: ""; }
+    .about-visual::after { position: absolute; inset: 45% 0 0; background: linear-gradient(transparent, rgba(0,0,0,.7)); content: ""; }
+    .image-caption { position: absolute; z-index: 1; right: 22px; bottom: 20px; left: 22px; color: white; font: italic 1.35rem var(--serif); }
     .about-copy > p { color: var(--muted); }
-    .signature { display: flex; align-items: center; gap: 14px; margin-top: 28px; }
-    .signature-mark { width: 48px; height: 48px; display: grid; place-items: center; border: 1px solid var(--gold); border-radius: 50%; color: var(--gold-dark); font: italic 1.7rem var(--serif); }
-    .signature strong { display: block; font-size: .86rem; }
-    .signature small { color: var(--muted); }
+    .about-points { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 30px; }
+    .about-point { padding-top: 14px; border-top: 1px solid var(--line); color: #dfdcd4; font-size: .77rem; }
+    .about-point::before { margin-right: 8px; color: var(--gold); content: "✦"; }
 
-    .services { background: #eee8de; }
+    .services { background: #151718; }
     .section-heading { max-width: 760px; margin: 0 auto 54px; text-align: center; }
     .section-heading .eyebrow { justify-content: center; }
     .section-heading p { max-width: 580px; margin: 0 auto; color: var(--muted); }
-    .service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-    .service-card { min-height: 300px; display: flex; flex-direction: column; padding: 32px; background: var(--paper); border: 1px solid var(--line); transition: transform .3s, box-shadow .3s; }
-    .service-card:hover { transform: translateY(-7px); box-shadow: var(--shadow); }
-    .service-index { color: var(--gold-dark); font-size: .68rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
-    .service-icon { width: 46px; height: 46px; display: grid; place-items: center; margin: 36px 0 20px; border: 1px solid var(--gold); border-radius: 50%; color: var(--gold-dark); }
-    .service-card h3 { margin: 0 0 8px; font-size: 1.65rem; }
-    .service-card p { margin: auto 0 0; color: var(--muted); font-size: .88rem; }
+    .service-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .service-card { min-height: 315px; display: flex; flex-direction: column; padding: 26px; border: 1px solid var(--line); background: linear-gradient(145deg, #1d1f20, #141516); transition: border-color .3s, transform .3s, background .3s; }
+    .service-card:hover { transform: translateY(-6px); border-color: rgba(211,180,119,.65); background: linear-gradient(145deg, #242321, #171819); }
+    .service-card-top { display: flex; justify-content: space-between; color: var(--gold); font-size: .65rem; letter-spacing: .14em; }
+    .service-icon { width: 48px; height: 48px; display: grid; place-items: center; margin: 36px 0 22px; border: 1px solid var(--line); border-radius: 50%; color: var(--gold-light); font: 1.4rem var(--serif); }
+    .service-card h3 { margin: 0 0 10px; font-size: 1.6rem; line-height: 1; }
+    .service-card p { margin: auto 0 0; color: var(--muted); font-size: .77rem; }
 
-    .care { min-height: 470px; display: grid; align-items: center; text-align: center; color: #fff; background: linear-gradient(rgba(38,34,28,.68), rgba(38,34,28,.68)), url("https://images.pexels.com/photos/4107120/pexels-photo-4107120.jpeg?auto=compress&cs=tinysrgb&w=2200") center 58%/cover no-repeat; }
-    .care .eyebrow { color: #ead7b7; }
-    .care h2 { max-width: 820px; margin-inline: auto; }
-    .care p { max-width: 650px; margin: 0 auto 28px; color: rgba(255,255,255,.82); }
+    .experience { position: relative; overflow: hidden; }
+    .experience::before { position: absolute; top: 10%; right: -120px; width: 420px; height: 420px; border: 1px solid rgba(211,180,119,.16); border-radius: 50%; box-shadow: 0 0 0 45px rgba(211,180,119,.025), 0 0 0 90px rgba(211,180,119,.02); content: ""; }
+    .experience-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(40px, 9vw, 110px); align-items: center; position: relative; }
+    .experience-lead { color: var(--muted); font-size: 1rem; }
+    .experience-list { display: grid; gap: 0; }
+    .experience-item { display: grid; grid-template-columns: 54px 1fr; gap: 16px; padding: 22px 0; border-top: 1px solid var(--line); }
+    .experience-item:last-child { border-bottom: 1px solid var(--line); }
+    .experience-item > span { color: var(--gold); font: 1.4rem var(--serif); }
+    .experience-item h3 { margin: 0 0 5px; font-size: 1.45rem; }
+    .experience-item p { margin: 0; color: var(--muted); font-size: .78rem; }
 
-    .principles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
-    .principle { padding-top: 24px; border-top: 1px solid var(--gold); }
-    .principle span { color: var(--gold-dark); font-size: .68rem; font-weight: 700; letter-spacing: .14em; }
-    .principle h3 { margin: 14px 0 8px; font-size: 1.55rem; }
-    .principle p { margin: 0; color: var(--muted); font-size: .91rem; }
+    .transformation { background: #151718; }
+    .transform-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(44px, 8vw, 100px); align-items: center; }
+    .compare { --split: 52%; min-height: 450px; position: relative; overflow: hidden; border: 1px solid var(--line); background: #232323; isolation: isolate; }
+    .compare-image { position: absolute; inset: 0; background: url("https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?auto=compress&cs=tinysrgb&w=1400") center / cover no-repeat; }
+    .compare-before { filter: grayscale(.78) brightness(.57) contrast(.9); }
+    .compare-after { clip-path: inset(0 calc(100% - var(--split)) 0 0); }
+    .compare::after { position: absolute; z-index: 2; top: 0; bottom: 0; left: var(--split); width: 1px; background: white; box-shadow: 0 0 20px 2px rgba(255,255,255,.8); content: ""; pointer-events: none; }
+    .compare-handle { position: absolute; z-index: 3; top: 50%; left: var(--split); width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid white; border-radius: 50%; background: rgba(16,17,18,.75); color: white; transform: translate(-50%,-50%); pointer-events: none; }
+    .compare-label { position: absolute; z-index: 3; top: 18px; padding: 6px 10px; background: rgba(16,17,18,.72); color: white; font-size: .63rem; letter-spacing: .12em; text-transform: uppercase; }
+    .compare-label--before { left: 16px; }
+    .compare-label--after { right: 16px; }
+    .compare input { position: absolute; z-index: 4; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; }
+    .compare-hint { margin: 12px 0 0; color: var(--muted); font-size: .68rem; }
+    .transform-copy p { color: var(--muted); }
+    .transform-copy .button { margin-top: 12px; }
 
-    .contact { background: #eee8de; }
-    .contact-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(44px, 8vw, 100px); align-items: start; }
-    .contact-copy { position: sticky; top: 120px; }
-    .contact-copy > p { max-width: 450px; color: var(--muted); }
-    .phone-link { display: inline-block; margin: 10px 0 26px; color: var(--ink); font: 500 clamp(1.8rem, 4vw, 2.7rem)/1.2 var(--serif); text-decoration-thickness: 1px; text-underline-offset: 8px; }
-    .contact-panel { padding: clamp(28px, 5vw, 48px); background: var(--paper); border: 1px solid var(--line); box-shadow: var(--shadow); }
+    .configurator { background: linear-gradient(135deg, #181a1b, #101112); }
+    .config-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 8vw, 100px); align-items: center; }
+    .room-card { min-height: 390px; position: relative; display: grid; place-items: center; overflow: hidden; border: 1px solid var(--line); background: radial-gradient(ellipse at 50% 25%, rgba(211,180,119,.13), transparent 60%), #141617; perspective: 900px; }
+    .room { width: min(68%, 390px); aspect-ratio: 1.2; position: relative; border: 1px solid rgba(234,217,181,.6); background: linear-gradient(145deg, rgba(234,217,181,.09), rgba(255,255,255,.015)); box-shadow: 24px 28px 80px rgba(0,0,0,.42), inset 0 0 50px rgba(211,180,119,.06); transform: rotateX(56deg) rotateZ(-34deg); transition: transform .5s ease; }
+    .room::before, .room::after { position: absolute; border: 1px solid rgba(234,217,181,.38); background: linear-gradient(135deg, rgba(211,180,119,.09), rgba(255,255,255,.015)); content: ""; }
+    .room::before { width: 100%; height: 50%; top: -50%; left: -1px; transform-origin: bottom; transform: skewY(-35deg); }
+    .room::after { width: 44%; height: 100%; top: -25%; right: -44%; transform: skewY(48deg); }
+    .room-window { position: absolute; z-index: 1; width: 32%; height: 36%; top: 15%; left: 26%; border: 1px solid var(--gold); background: linear-gradient(140deg, rgba(255,255,255,.36), rgba(211,180,119,.08)); }
+    .room-light { position: absolute; width: 70px; height: 70px; top: 20%; right: 19%; border-radius: 50%; background: var(--gold); filter: blur(45px); opacity: .35; }
+    .room-label { position: absolute; right: 20px; bottom: 18px; color: var(--gold-light); font-size: .62rem; letter-spacing: .17em; text-transform: uppercase; }
+    .config-copy > p { color: var(--muted); }
+    .config-fields { display: grid; gap: 22px; margin-top: 28px; }
+    .config-fields label { display: flex; justify-content: space-between; gap: 14px; margin-bottom: 10px; color: #e8e5de; font-size: .78rem; }
+    .config-fields output { color: var(--gold); font-weight: 700; }
+    input[type="range"] { width: 100%; accent-color: var(--gold); }
+    .room-options { display: flex; flex-wrap: wrap; gap: 8px; }
+    .room-option { padding: 9px 12px; border: 1px solid var(--line); background: transparent; color: var(--muted); font-size: .69rem; cursor: pointer; transition: border-color .2s, color .2s, background .2s; }
+    .room-option[aria-pressed="true"], .room-option:hover { border-color: var(--gold); background: rgba(211,180,119,.1); color: var(--gold-light); }
+    .config-result { padding: 15px 17px; border-left: 2px solid var(--gold); background: rgba(211,180,119,.06); color: #dedbd4; font-size: .78rem; }
+    .config-copy .button { margin-top: 22px; }
+
+    .contact { background: #151718; }
+    .contact-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(42px, 8vw, 96px); align-items: start; }
+    .contact-info > p { max-width: 420px; color: var(--muted); }
+    .contact-phone { display: inline-block; margin: 14px 0 22px; color: var(--gold-light); font: 500 clamp(2rem, 4vw, 3.25rem)/1.1 var(--serif); text-decoration: none; }
+    .contact-links { display: flex; flex-wrap: wrap; gap: 14px 20px; }
+    .contact-links a { color: #e8e5de; font-size: .76rem; text-decoration-color: var(--gold); text-underline-offset: 5px; }
+    .contact-city { margin-top: 34px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: .78rem; }
+    .contact-city strong { display: block; margin-bottom: 3px; color: var(--gold-light); font-size: .68rem; letter-spacing: .13em; text-transform: uppercase; }
+    .contact-panel { padding: clamp(24px, 4vw, 42px); border: 1px solid var(--line); background: #1b1d1e; }
     .contact-panel h3 { margin: 0 0 5px; font-size: 2rem; }
-    .contact-panel > p { color: var(--muted); font-size: .84rem; }
-    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 26px; }
+    .contact-panel > p { color: var(--muted); font-size: .76rem; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 24px; }
     .field { display: grid; gap: 7px; }
     .field--full { grid-column: 1 / -1; }
-    .field label { color: var(--ink); font-size: .72rem; font-weight: 700; letter-spacing: .04em; }
-    .field input, .field select, .field textarea { width: 100%; border: 1px solid var(--line); border-radius: 0; background: #fff; color: var(--ink); }
-    .field input, .field select { height: 50px; padding-inline: 14px; }
-    .field textarea { min-height: 110px; resize: vertical; padding: 12px 14px; }
-    .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--gold-dark); outline: 2px solid rgba(199,168,120,.22); }
+    .field label { color: #dfdcd4; font-size: .68rem; font-weight: 600; }
+    .field input, .field select, .field textarea { width: 100%; min-height: 48px; padding: 11px 13px; border: 1px solid rgba(255,255,255,.13); border-radius: 0; background: #121415; color: var(--ink); }
+    .field textarea { min-height: 92px; resize: vertical; }
+    .field input::placeholder, .field textarea::placeholder { color: #767670; }
+    .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--gold); outline: 1px solid var(--gold); }
     .contact-panel .button { width: 100%; margin-top: 18px; }
-    .form-status { min-height: 22px; margin: 12px 0 0; color: var(--gold-dark); font-size: .78rem; }
+    .form-status { min-height: 20px; margin: 10px 0 0; color: var(--gold-light); font-size: .7rem; }
+    .map-wrap { height: 270px; margin-top: 28px; overflow: hidden; border: 1px solid var(--line); filter: grayscale(1) invert(.9) hue-rotate(170deg) saturate(.5); }
+    .map-wrap iframe { width: 100%; height: 100%; border: 0; }
 
-    .footer { padding: 30px 0; background: #25231f; color: rgba(255,255,255,.68); font-size: .76rem; }
-    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-    .footer a { color: #fff; text-decoration-color: var(--gold); text-underline-offset: 5px; }
-    .footer-domain { color: rgba(255,255,255,.54); }
+    .footer { padding: 28px 0; border-top: 1px solid var(--line); background: #0c0d0e; color: var(--muted); font-size: .68rem; }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .footer a { color: #e8e5de; text-decoration-color: var(--gold); text-underline-offset: 4px; }
+    .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.visible { opacity: 1; transform: none; }
+    @keyframes hero-arrive { from { transform: scale(1.12); } to { transform: scale(1.04); } }
+    @keyframes orb-float { 0%,100% { margin-top: 0; } 50% { margin-top: -14px; } }
 
-    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .75s ease, transform .75s ease; }
-    .reveal.visible { opacity: 1; transform: translateY(0); }
-
-    @media (max-width: 980px) {
-      .nav-phone { display: none; }
+    @media (max-width: 1000px) {
+      .nav-links { gap: 15px; }
+      .nav-links a { font-size: .6rem; }
       .service-grid { grid-template-columns: repeat(2, 1fr); }
-      .hero-content { width: 68%; }
-      .floating-card { right: 3%; }
+      .orb { right: 10%; opacity: .8; }
     }
-
     @media (max-width: 760px) {
+      html { scroll-padding-top: 72px; }
       .container { width: min(100% - 36px, 560px); }
       .section { padding-block: 78px; }
-      .header { background: rgba(248,245,239,.94); backdrop-filter: blur(14px); }
-      .nav { height: 70px; }
-      .brand { font-size: .68rem; }
-      .brand-mark { width: 36px; }
+      .nav { min-height: 70px; }
+      .brand { font-size: .7rem; }
+      .brand-mark { width: 35px; height: 35px; }
+      .nav-city, .nav-phone { display: none; }
       .menu-toggle { display: grid; place-items: center; }
-      .nav-links { position: fixed; inset: 70px 0 auto; display: grid; gap: 0; max-height: 0; overflow: hidden; padding: 0 18px; background: var(--ivory); border-bottom: 1px solid var(--line); transition: max-height .35s, padding .35s; }
-      .nav-links.is-open { max-height: 330px; padding-block: 12px 20px; }
-      .nav-links a { display: block; padding: 13px 0; }
-      .hero { min-height: 700px; height: calc(100svh - 20px); align-items: end; }
-      .hero-bg { inset: -4%; background-position: 62% center; }
-      .hero::before { background: linear-gradient(0deg, rgba(248,245,239,.99) 0%, rgba(248,245,239,.82) 50%, rgba(248,245,239,.12) 100%); }
-      .hero-content { width: 100%; padding: 0 0 48px; }
-      .hero h1 { font-size: clamp(3.5rem, 16vw, 5.5rem); }
-      .hero-copy { max-width: 430px; font-size: .94rem; }
-      .hero-actions { align-items: stretch; max-width: 360px; }
-      .hero-actions .button { flex: 1; }
-      .hero-stats { display: none; }
-      .floating-card { display: none; }
-      .sphere-one { width: 64px; right: 10%; top: 14%; }
-      .sphere-two { display: none; }
-      .trust-grid { grid-template-columns: 1fr; padding-block: 6px; }
-      .trust-item { min-height: 82px; padding: 14px 4px; }
-      .trust-item + .trust-item { border-left: 0; border-top: 1px solid var(--line); }
-      .about-grid, .contact-grid { grid-template-columns: 1fr; }
-      .about-grid { gap: 42px; }
-      .about-photo { height: 390px; margin-right: 10px; }
-      .service-grid, .principles { grid-template-columns: 1fr; }
+      .nav-links { position: fixed; inset: 70px 0 auto; display: grid; gap: 0; max-height: 0; overflow: hidden; padding: 0 22px; background: #101112; border-bottom: 1px solid transparent; transition: max-height .3s, padding .3s, border-color .3s; }
+      .nav-links.is-open { max-height: 330px; padding-block: 10px 22px; border-color: var(--line); }
+      .nav-links li { border-top: 1px solid rgba(255,255,255,.07); }
+      .nav-links a { display: block; padding: 13px 0; font-size: .7rem; }
+      .hero { min-height: 760px; min-height: max(690px, 100svh); align-items: end; }
+      .hero-image { background-position: 58% center; }
+      .hero::before { background: linear-gradient(0deg, rgba(10,11,12,.98) 0%, rgba(10,11,12,.84) 48%, rgba(10,11,12,.25) 100%); }
+      .hero-content { width: 100%; padding: 0 0 52px; }
+      .hero h1 { margin: 18px 0; font-size: clamp(4rem, 18vw, 6.4rem); }
+      .hero-copy { max-width: 460px; font-size: .9rem; }
+      .hero-actions { max-width: 390px; }
+      .hero-actions .button { flex: 1; padding-inline: 12px; font-size: .65rem; }
+      .hero-messengers { margin-top: 17px; }
+      .hero-note { margin-top: 30px; font-size: .58rem; }
+      .orb { width: 130px; top: 17%; right: 13%; }
+      .hero-scroll { display: none; }
+      .proof-grid { grid-template-columns: 1fr; padding-block: 4px; }
+      .proof-item { min-height: 74px; padding: 13px 4px; }
+      .proof-item + .proof-item { border-top: 1px solid var(--line); border-left: 0; }
+      .about-grid, .experience-grid, .transform-grid, .config-grid, .contact-grid { grid-template-columns: 1fr; }
+      .about-grid { gap: 45px; }
+      .about-visual { min-height: 370px; margin-right: 10px; }
+      .service-grid { grid-template-columns: 1fr; }
       .service-card { min-height: 250px; }
-      .care { min-height: 430px; }
-      .contact-copy { position: static; }
+      .service-icon { margin: 27px 0 16px; }
+      .experience-grid { gap: 28px; }
+      .compare { min-height: 350px; }
+      .room-card { min-height: 320px; }
+      .contact-grid { gap: 34px; }
       .form-grid { grid-template-columns: 1fr; }
       .field--full { grid-column: auto; }
       .footer-inner { flex-direction: column; align-items: flex-start; }
     }
-
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
-      *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
       .reveal { opacity: 1; transform: none; }
     }
   </style>
@@ -218,62 +264,69 @@
     <nav class="nav container" aria-label="Головна навігація">
       <a class="brand" href="#home" aria-label="Aura Luxury Cleaning — на головну">
         <span class="brand-mark" aria-hidden="true">A</span>
-        <span>AURA <small>LUXURY CLEANING</small></span>
+        <span class="brand-name">AURA<small>LUXURY CLEANING</small></span>
       </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Відкрити меню">☰</button>
       <ul class="nav-links" id="primary-menu">
-        <li><a href="#about">Про нас</a></li>
+        <li><a href="#experience">Філософія</a></li>
         <li><a href="#services">Послуги</a></li>
-        <li><a href="#approach">Підхід</a></li>
+        <li><a href="#result">Результат</a></li>
         <li><a href="#contact">Контакти</a></li>
       </ul>
-      <a class="button button--outline nav-phone" href="tel:+380632805829">Зателефонувати</a>
+      <div class="nav-right">
+        <span class="nav-city">Кременчук · Україна</span>
+        <a class="nav-phone" href="tel:+380632805829">+380 63 280 58 29</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Відкрити меню">☰</button>
+      </div>
     </nav>
   </header>
 
   <main>
     <section class="hero" id="home" aria-labelledby="hero-title">
-      <div class="hero-bg" aria-hidden="true"></div>
-      <div class="float-sphere sphere-one" aria-hidden="true"></div>
-      <div class="float-sphere sphere-two" aria-hidden="true"></div>
+      <div class="hero-image" aria-hidden="true"></div>
+      <div class="orb" aria-hidden="true"></div>
       <div class="container">
         <div class="hero-content">
-          <span class="eyebrow">Преміальне прибирання оселі</span>
-          <h1 id="hero-title">Ваш простір.<em>Нова гармонія.</em></h1>
-          <p class="hero-copy">Дбайливий догляд за домом, у якому чистота — це більше, ніж порядок. Це спокій, комфорт і турбота про кожну деталь.</p>
+          <span class="hero-kicker">Приватний сервіс · Кременчук</span>
+          <h1 id="hero-title">Aura<span>Luxury</span></h1>
+          <p class="hero-copy">Бездоганність, яку ви відчуваєте. Делікатний клінінг для приватних резиденцій, дизайнерських інтер’єрів і просторів, що заслуговують на особливу увагу.</p>
           <div class="hero-actions">
-            <a class="button button--gold" href="tel:+380632805829">Зателефонувати <span aria-hidden="true">↗</span></a>
-            <a class="button button--outline" href="#contact">Замовити прибирання</a>
+            <a class="button" href="#contact">Замовити приватний сервіс <span aria-hidden="true">↗</span></a>
+            <a class="button button--quiet" href="tel:+380632805829">Зателефонувати</a>
           </div>
-          <div class="hero-stats" aria-label="Переваги Aura">
-            <div class="hero-stat"><strong>100%</strong><span>уваги до деталей</span></div>
-            <div class="hero-stat"><strong>1:1</strong><span>індивідуальний план</span></div>
+          <div class="hero-messengers" aria-label="Швидкий зв'язок">
+            <a href="https://t.me/+380632805829" target="_blank" rel="noopener noreferrer">Telegram ↗</a>
+            <a href="viber://chat?number=%2B380632805829">Viber ↗</a>
           </div>
+          <div class="hero-note">Особливий догляд. Абсолютна делікатність.</div>
         </div>
       </div>
-      <div class="floating-card" aria-hidden="true">
-        <strong>Чистота навпіл із турботою</strong>
-        <span>Делікатний догляд для вашого дому</span>
+      <a class="hero-scroll" href="#philosophy">Відкрити Aura</a>
+    </section>
+
+    <section class="proof" aria-label="Переваги Aura">
+      <div class="container proof-grid">
+        <div class="proof-item"><span class="proof-no">01</span><span><strong>Приватність і довіра</strong><small>Повага до вашого дому та часу</small></span></div>
+        <div class="proof-item"><span class="proof-no">02</span><span><strong>Делікатність до матеріалів</strong><small>Увага до кожної поверхні</small></span></div>
+        <div class="proof-item"><span class="proof-no">03</span><span><strong>Сервіс у Кременчуці</strong><small>Персональний підхід до кожного простору</small></span></div>
       </div>
     </section>
 
-    <section class="trust" aria-label="Переваги Aura">
-      <div class="container trust-grid">
-        <div class="trust-item"><span class="trust-num">01</span><span><strong>Увага до деталей</strong>Догляд за кожною поверхнею</span></div>
-        <div class="trust-item"><span class="trust-num">02</span><span><strong>Делікатні засоби</strong>З урахуванням матеріалів оселі</span></div>
-        <div class="trust-item"><span class="trust-num">03</span><span><strong>Індивідуальний підхід</strong>План для вашого простору</span></div>
-      </div>
-    </section>
-
-    <section class="section" id="about">
+    <section class="section" id="philosophy">
       <div class="container about-grid">
-        <div class="about-photo reveal" role="img" aria-label="Сучасна світла вітальня після прибирання"></div>
+        <div class="about-visual reveal" role="img" aria-label="Елегантний інтер'єр приватної резиденції">
+          <span class="image-caption">Простір, у якому легко дихати.</span>
+        </div>
         <div class="about-copy reveal">
-          <span class="eyebrow">Філософія Aura</span>
-          <h2>Чистота, створена з турботою</h2>
-          <p>Ми віримо, що справжній комфорт починається з відчуття дому. Aura поєднує професійний підхід, уважність до деталей і делікатне ставлення до вашого простору.</p>
-          <p>Перед початком роботи узгоджуємо побажання, типи поверхонь і важливі для вас зони, щоб результат відповідав саме вашому дому.</p>
-          <div class="signature"><span class="signature-mark" aria-hidden="true">A.</span><span><strong>Команда Aura</strong><small>Піклуємося про простір, який ви любите</small></span></div>
+          <span class="eyebrow">The Aura experience</span>
+          <h2>Розкіш — у відчутті спокою</h2>
+          <p>Ми створюємо не просто чистоту, а відчуття гармонії у вашому просторі. Кожне замовлення починається з розмови про ваші очікування, особливості інтер’єру та важливі деталі.</p>
+          <p>Працюємо дбайливо, узгоджуємо обсяг послуг заздалегідь і цінуємо приватність клієнтів.</p>
+          <div class="about-points">
+            <div class="about-point">Індивідуальний план догляду</div>
+            <div class="about-point">Делікатність до поверхонь</div>
+            <div class="about-point">Узгоджені домовленості</div>
+            <div class="about-point">Конфіденційний сервіс</div>
+          </div>
         </div>
       </div>
     </section>
@@ -281,67 +334,115 @@
     <section class="section services" id="services">
       <div class="container">
         <div class="section-heading reveal">
-          <span class="eyebrow">Послуги</span>
-          <h2>Догляд для кожного простору</h2>
-          <p>Оберіть формат прибирання — деталі та побажання обговоримо телефоном.</p>
+          <span class="eyebrow">Premium services · Кременчук</span>
+          <h2>Сервіс для виняткових просторів</h2>
+          <p>Підбираємо формат робіт під тип нерухомості, оздоблення та ваші побажання.</p>
         </div>
         <div class="service-grid">
-          <article class="service-card reveal"><span class="service-index">01 / Регулярний догляд</span><div class="service-icon" aria-hidden="true">✦</div><h3>Підтримувальне</h3><p>Регулярна чистота у вашому ритмі: кухня, ванна кімната, пил і підлога.</p></article>
-          <article class="service-card reveal"><span class="service-index">02 / Глибоке очищення</span><div class="service-icon" aria-hidden="true">◇</div><h3>Генеральне</h3><p>Детальне прибирання кімнат і важкодоступних зон для відчуття оновлення.</p></article>
-          <article class="service-card reveal"><span class="service-index">03 / Новий початок</span><div class="service-icon" aria-hidden="true">⌂</div><h3>Після ремонту</h3><p>Обережно прибираємо пил і сліди ремонтних робіт, готуючи оселю до життя.</p></article>
-          <article class="service-card reveal"><span class="service-index">04 / Особлива турбота</span><div class="service-icon" aria-hidden="true">✧</div><h3>Догляд за інтер’єром</h3><p>Бережне очищення меблів та поверхонь з урахуванням їхніх матеріалів.</p></article>
-          <article class="service-card reveal"><span class="service-index">05 / Вікна та світло</span><div class="service-icon" aria-hidden="true">▧</div><h3>Миття вікон</h3><p>Чисті вікна та більше природного світла у вашому просторі.</p></article>
-          <article class="service-card reveal"><span class="service-index">06 / Індивідуально</span><div class="service-icon" aria-hidden="true">＋</div><h3>Персональний план</h3><p>Складемо зручний перелік робіт саме для вашого дому та потреб.</p></article>
+          <article class="service-card reveal"><div class="service-card-top"><span>01 / RESIDENCE</span><span>✦</span></div><div class="service-icon" aria-hidden="true">⌂</div><h3>Приватні резиденції</h3><p>Догляд за котеджами, пентхаусами та будинками з індивідуальним планом робіт.</p></article>
+          <article class="service-card reveal"><div class="service-card-top"><span>02 / AFTER DESIGN</span><span>✦</span></div><div class="service-icon" aria-hidden="true">◇</div><h3>Після ремонту</h3><p>Делікатне очищення простору після дизайнерського ремонту та оздоблювальних робіт.</p></article>
+          <article class="service-card reveal"><div class="service-card-top"><span>03 / PANORAMA</span><span>✦</span></div><div class="service-icon" aria-hidden="true">▧</div><h3>Панорамні вікна</h3><p>Миття вікон і скляних поверхонь. Висотні роботи — після окремого узгодження.</p></article>
+          <article class="service-card reveal"><div class="service-card-top"><span>04 / TEXTILE CARE</span><span>✦</span></div><div class="service-icon" aria-hidden="true">✧</div><h3>Догляд за інтер’єром</h3><p>Дбайливе очищення меблів, текстилю та килимів з урахуванням матеріалів.</p></article>
         </div>
       </div>
     </section>
 
-    <section class="care" id="approach">
-      <div class="container reveal">
-        <span class="eyebrow">Делікатність у кожному русі</span>
-        <h2>Ваш інтер’єр заслуговує на особливий догляд</h2>
-        <p>Підбираємо підхід відповідно до особливостей оселі, цінуємо ваш час і дотримуємося узгоджених домовленостей.</p>
-        <a class="button button--gold" href="#contact">Обговорити прибирання</a>
+    <section class="section experience" id="experience">
+      <div class="container experience-grid">
+        <div class="reveal">
+          <span class="eyebrow">Підхід Aura</span>
+          <h2>Продумано до найменшої деталі</h2>
+          <p class="experience-lead">Ваша оселя має власний характер. Ми враховуємо матеріали, ритм життя та очікування, перш ніж узгодити план догляду.</p>
+          <a class="text-link" href="tel:+380632805829">Обговорити ваш простір ↗</a>
+        </div>
+        <div class="experience-list reveal">
+          <article class="experience-item"><span>01</span><div><h3>Спершу — знайомство</h3><p>Уточнюємо тип об’єкта, покриття та ваші пріоритети.</p></div></article>
+          <article class="experience-item"><span>02</span><div><h3>Рішення з увагою</h3><p>Погоджуємо перелік робіт і засоби відповідно до поверхонь.</p></div></article>
+          <article class="experience-item"><span>03</span><div><h3>Сервіс у вашому темпі</h3><p>Працюємо за попередніми домовленостями й поважаємо приватність.</p></div></article>
+        </div>
       </div>
     </section>
 
-    <section class="section">
-      <div class="container">
-        <div class="section-heading reveal">
-          <span class="eyebrow">Наші принципи</span>
-          <h2>Турбота без компромісів</h2>
-          <p>Підхід, що ставить ваш комфорт і довіру на перше місце.</p>
+    <section class="section transformation" id="result">
+      <div class="container transform-grid">
+        <div class="compare reveal" id="compare" aria-label="Інтерактивний демонстраційний повзунок">
+          <div class="compare-image compare-before" aria-hidden="true"></div>
+          <div class="compare-image compare-after" aria-hidden="true"></div>
+          <span class="compare-label compare-label--before">До</span>
+          <span class="compare-label compare-label--after">Після</span>
+          <span class="compare-handle" aria-hidden="true">↔</span>
+          <input id="compare-range" type="range" min="0" max="100" value="52" aria-label="Перетягніть, щоб порівняти демонстраційні зображення">
         </div>
-        <div class="principles">
-          <article class="principle reveal"><span>01 — ОБДУМАНО</span><h3>З увагою до оселі</h3><p>Підбираємо спосіб очищення відповідно до поверхонь і побажань.</p></article>
-          <article class="principle reveal"><span>02 — ДБАЙЛИВО</span><h3>Бережне ставлення</h3><p>Працюємо уважно, поважаючи ваш простір і речі, які для вас важливі.</p></article>
-          <article class="principle reveal"><span>03 — ВІДКРИТО</span><h3>Чіткі домовленості</h3><p>До початку узгоджуємо обсяг робіт і відповідаємо на запитання.</p></article>
+        <div class="transform-copy reveal">
+          <span class="eyebrow">Результат у деталях</span>
+          <h2>Чистота, яку видно</h2>
+          <p>Перетягніть повзунок, щоб побачити роботу інтерактивного порівняння. Зображення на цьому макеті — демонстраційне, а не документальне фото одного об’єкта до та після прибирання.</p>
+          <p>Для кожної оселі ми узгоджуємо очікуваний результат і перелік робіт до початку сервісу.</p>
+          <a class="button button--quiet" href="#contact">Обговорити результат</a>
+          <p class="compare-hint">Рухайте повзунок або натисніть на зображення.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section configurator" id="showroom">
+      <div class="container config-grid">
+        <div class="room-card reveal" id="room-card" aria-label="Інтерактивна візуалізація приміщення">
+          <div class="room-light" aria-hidden="true"></div>
+          <div class="room" aria-hidden="true"><span class="room-window"></span></div>
+          <span class="room-label">Aura · Кременчук</span>
+        </div>
+        <div class="config-copy reveal">
+          <span class="eyebrow">Персональний прорахунок</span>
+          <h2>Почнімо з вашого простору</h2>
+          <p>Оберіть тип приміщення та орієнтовну площу — підготуємо індивідуальну пропозицію без автоматичних шаблонних цін.</p>
+          <div class="config-fields">
+            <div>
+              <label for="area-range">Орієнтовна площа <output id="area-output" for="area-range">120 м²</output></label>
+              <input id="area-range" type="range" min="30" max="500" step="10" value="120">
+            </div>
+            <div>
+              <label>Тип простору</label>
+              <div class="room-options" role="group" aria-label="Оберіть тип простору">
+                <button class="room-option" type="button" aria-pressed="true" data-room="Котедж">Котедж</button>
+                <button class="room-option" type="button" aria-pressed="false" data-room="Пентхаус">Пентхаус</button>
+                <button class="room-option" type="button" aria-pressed="false" data-room="Комерційний простір">Комерційний простір</button>
+              </div>
+            </div>
+            <div class="config-result" id="config-result" aria-live="polite">Котедж · 120 м². Підготуємо персональний план і погодимо вартість до початку робіт.</div>
+          </div>
+          <a class="button" id="config-cta" href="#contact">Запросити прорахунок <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
 
     <section class="section contact" id="contact">
       <div class="container contact-grid">
-        <div class="contact-copy reveal">
-          <span class="eyebrow">Зв’яжіться з нами</span>
-          <h2>Почнімо з розмови</h2>
-          <p>Розкажіть про ваш простір і побажання — допоможемо підібрати формат прибирання.</p>
-          <a class="phone-link" href="tel:+380632805829">+380 63 280 58 29</a>
-          <br>
-          <a class="button button--outline" href="tel:+380632805829">Подзвонити зараз <span aria-hidden="true">↗</span></a>
+        <div class="contact-info reveal">
+          <span class="eyebrow">VIP booking · Кременчук</span>
+          <h2>Поговорімо про ваш дім</h2>
+          <p>Зателефонуйте або залиште коротку заявку — ми уточнимо деталі та запропонуємо формат сервісу.</p>
+          <a class="contact-phone" href="tel:+380632805829">+380 63 280 58 29</a>
+          <div class="contact-links">
+            <a href="https://t.me/+380632805829" target="_blank" rel="noopener noreferrer">Написати в Telegram ↗</a>
+            <a href="viber://chat?number=%2B380632805829">Написати у Viber ↗</a>
+          </div>
+          <div class="contact-city"><strong>Місто обслуговування</strong>Кременчук та околиці — за попереднім узгодженням.</div>
+          <div class="map-wrap">
+            <iframe title="Карта міста Кременчук" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.openstreetmap.org/export/embed.html?bbox=33.34%2C49.02%2C33.50%2C49.12&layer=mapnik&marker=49.068%2C33.420"></iframe>
+          </div>
         </div>
         <div class="contact-panel reveal">
-          <h3>Залишити заявку</h3>
-          <p>Ми зв’яжемося з вами для уточнення деталей.</p>
+          <h3>Запит на приватний сервіс</h3>
+          <p>Заявка сформує повідомлення в Telegram. Перевірте його та натисніть «Надіслати» у застосунку.</p>
           <form id="contact-form">
             <div class="form-grid">
-              <div class="field"><label for="name">Ваше ім’я</label><input id="name" name="name" type="text" autocomplete="name" required placeholder="Наприклад, Олена"></div>
-              <div class="field"><label for="phone">Телефон</label><input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="+380"></div>
-              <div class="field"><label for="service">Тип прибирання</label><select id="service" name="service"><option>Підтримувальне</option><option>Генеральне</option><option>Після ремонту</option><option>Догляд за інтер’єром</option><option>Миття вікон</option><option>Персональний план</option></select></div>
-              <div class="field"><label for="area">Площа оселі</label><input id="area" name="area" type="text" placeholder="Наприклад, 85 м²"></div>
-              <div class="field field--full"><label for="message">Побажання</label><textarea id="message" name="message" placeholder="Місто, формат будинку та важливі для вас деталі"></textarea></div>
+              <div class="field"><label for="name">Як до вас звертатися</label><input id="name" name="name" type="text" autocomplete="name" required placeholder="Ваше ім’я"></div>
+              <div class="field"><label for="phone">Номер телефону</label><input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="+380"></div>
+              <div class="field"><label for="service">Послуга</label><select id="service" name="service"><option>Приватна резиденція</option><option>Після ремонту</option><option>Панорамні вікна</option><option>Догляд за інтер’єром</option><option>Персональний план</option></select></div>
+              <div class="field"><label for="area">Площа, якщо відома</label><input id="area" name="area" type="text" inputmode="numeric" placeholder="Наприклад, 120 м²"></div>
+              <div class="field field--full"><label for="details">Коротко про ваш запит</label><textarea id="details" name="details" placeholder="Тип простору, бажаний час або важливі деталі"></textarea></div>
             </div>
-            <button class="button button--gold" type="submit">Надіслати заявку <span aria-hidden="true">↗</span></button>
+            <button class="button" type="submit">Сформувати заявку <span aria-hidden="true">↗</span></button>
             <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
           </form>
         </div>
@@ -351,87 +452,117 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <span>© <span id="year"></span> Aura Luxury Cleaning. Усі права захищені.</span>
-      <a href="http://aura.cx.ua/" class="footer-domain">aura.cx.ua</a>
+      <span>© <span id="year"></span> Aura Luxury Cleaning · Кременчук</span>
+      <a href="https://aura.cx.ua/">aura.cx.ua</a>
       <a href="tel:+380632805829">+380 63 280 58 29</a>
     </div>
   </footer>
 
   <script>
     (() => {
-      const header = document.getElementById('header');
-      const menuButton = document.querySelector('.menu-toggle');
-      const menu = document.getElementById('primary-menu');
-      const hero = document.querySelector('.hero');
-      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const header = document.getElementById("header");
+      const menuButton = document.querySelector(".menu-toggle");
+      const menu = document.getElementById("primary-menu");
+      const hero = document.querySelector(".hero");
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
       const closeMenu = () => {
-        menuButton.setAttribute('aria-expanded', 'false');
-        menu.classList.remove('is-open');
-        document.body.classList.remove('menu-open');
-        menuButton.textContent = '☰';
+        menuButton.setAttribute("aria-expanded", "false");
+        menu.classList.remove("is-open");
+        header.classList.remove("menu-active");
+        document.body.classList.remove("menu-open");
+        menuButton.textContent = "☰";
+        menuButton.setAttribute("aria-label", "Відкрити меню");
       };
 
-      menuButton.addEventListener('click', () => {
-        const open = menuButton.getAttribute('aria-expanded') === 'true';
-        menuButton.setAttribute('aria-expanded', String(!open));
-        menu.classList.toggle('is-open', !open);
-        document.body.classList.toggle('menu-open', !open);
-        menuButton.textContent = open ? '☰' : '×';
+      menuButton.addEventListener("click", () => {
+        const isOpen = menuButton.getAttribute("aria-expanded") === "true";
+        menuButton.setAttribute("aria-expanded", String(!isOpen));
+        menuButton.textContent = isOpen ? "☰" : "×";
+        menuButton.setAttribute("aria-label", isOpen ? "Відкрити меню" : "Закрити меню");
+        menu.classList.toggle("is-open", !isOpen);
+        header.classList.toggle("menu-active", !isOpen);
+        document.body.classList.toggle("menu-open", !isOpen);
       });
-      menu.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+      menu.querySelectorAll("a").forEach(link => link.addEventListener("click", closeMenu));
 
-      const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 20);
-      onScroll();
-      window.addEventListener('scroll', onScroll, { passive: true });
+      const updateHeader = () => header.classList.toggle("scrolled", window.scrollY > 24);
+      updateHeader();
+      window.addEventListener("scroll", updateHeader, { passive: true });
 
-      if (!reduceMotion) {
-        hero.addEventListener('pointermove', event => {
-          const rect = hero.getBoundingClientRect();
-          const x = (event.clientX - rect.left) / rect.width - .5;
-          const y = (event.clientY - rect.top) / rect.height - .5;
-          hero.style.setProperty('--orb-x', `${x * -28}px`);
-          hero.style.setProperty('--orb-y', `${y * -28}px`);
-          hero.style.setProperty('--card-x', `${x * 18}px`);
-          hero.style.setProperty('--card-y', `${y * 14}px`);
-          hero.style.setProperty('--s1-x', `${x * -42}px`);
-          hero.style.setProperty('--s1-y', `${y * -34}px`);
-          hero.style.setProperty('--s2-x', `${x * 32}px`);
-          hero.style.setProperty('--s2-y', `${y * 26}px`);
-          hero.querySelector('.hero-bg').style.transform = `scale(1.05) translate3d(${x * -10}px, ${y * -8}px, 0)`;
+      if (!reduceMotion && window.matchMedia("(pointer: fine)").matches) {
+        hero.addEventListener("pointermove", event => {
+          const bounds = hero.getBoundingClientRect();
+          const x = (event.clientX - bounds.left) / bounds.width - .5;
+          const y = (event.clientY - bounds.top) / bounds.height - .5;
+          hero.style.setProperty("--orb-x", `${x * -24}px`);
+          hero.style.setProperty("--orb-y", `${y * -20}px`);
+          hero.style.setProperty("--ring-x", `${x * 18}px`);
+          hero.style.setProperty("--ring-y", `${y * 14}px`);
         });
-        hero.addEventListener('pointerleave', () => hero.querySelector('.hero-bg').style.transform = 'scale(1.05)');
       }
 
-      const revealObserver = new IntersectionObserver(entries => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-            revealObserver.unobserve(entry.target);
-          }
-        });
-      }, { threshold: .12 });
-      document.querySelectorAll('.reveal').forEach(element => revealObserver.observe(element));
+      if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: .12 });
+        document.querySelectorAll(".reveal").forEach(element => observer.observe(element));
+      } else {
+        document.querySelectorAll(".reveal").forEach(element => element.classList.add("visible"));
+      }
 
-      document.getElementById('year').textContent = new Date().getFullYear();
+      const compare = document.getElementById("compare");
+      const compareRange = document.getElementById("compare-range");
+      const updateCompare = () => compare.style.setProperty("--split", `${compareRange.value}%`);
+      compareRange.addEventListener("input", updateCompare);
+      compare.addEventListener("pointerdown", event => {
+        if (event.target === compareRange) return;
+        const bounds = compare.getBoundingClientRect();
+        compareRange.value = String(Math.round(Math.min(1, Math.max(0, (event.clientX - bounds.left) / bounds.width)) * 100));
+        updateCompare();
+      });
+      updateCompare();
 
-      document.getElementById('contact-form').addEventListener('submit', event => {
+      const areaRange = document.getElementById("area-range");
+      const areaOutput = document.getElementById("area-output");
+      const configResult = document.getElementById("config-result");
+      const roomButtons = [...document.querySelectorAll(".room-option")];
+      let selectedRoom = "Котедж";
+      const updateConfig = () => {
+        const area = `${areaRange.value} м²`;
+        areaOutput.value = area;
+        areaOutput.textContent = area;
+        configResult.textContent = `${selectedRoom} · ${area}. Підготуємо персональний план і погодимо вартість до початку робіт.`;
+      };
+      areaRange.addEventListener("input", updateConfig);
+      roomButtons.forEach(button => button.addEventListener("click", () => {
+        selectedRoom = button.dataset.room;
+        roomButtons.forEach(item => item.setAttribute("aria-pressed", String(item === button)));
+        updateConfig();
+      }));
+
+      document.getElementById("year").textContent = String(new Date().getFullYear());
+      document.getElementById("contact-form").addEventListener("submit", event => {
         event.preventDefault();
         const form = event.currentTarget;
         if (!form.reportValidity()) return;
         const data = new FormData(form);
-        const status = document.getElementById('form-status');
-        const text = [
-          'Заявка з сайту Aura Luxury Cleaning',
-          `Ім’я: ${data.get('name')}`,
-          `Телефон: ${data.get('phone')}`,
-          `Послуга: ${data.get('service')}`,
-          `Площа: ${data.get('area') || 'не вказано'}`,
-          `Побажання: ${data.get('message') || 'не вказано'}`
-        ].join('\n');
-        const url = `https://wa.me/380632805829?text=${encodeURIComponent(text)}`;
-        status.textContent = 'Дякуємо! Відкриваємо WhatsApp для надсилання заявки.';
-        window.open(url, '_blank', 'noopener,noreferrer');
+        const message = [
+          "Запит на приватний сервіс Aura Luxury Cleaning, Кременчук",
+          `Ім’я: ${data.get("name")}`,
+          `Телефон: ${data.get("phone")}`,
+          `Послуга: ${data.get("service")}`,
+          `Площа: ${data.get("area") || "не вказано"}`,
+          `Деталі: ${data.get("details") || "не вказано"}`
+        ].join("\n");
+        const shareUrl = `https://t.me/share/url?url=${encodeURIComponent("https://aura.cx.ua/")}&text=${encodeURIComponent(message)}`;
+        document.getElementById("form-status").textContent = "Відкриваємо Telegram. Перевірте текст і підтвердьте надсилання.";
+        window.open(shareUrl, "_blank", "noopener,noreferrer");
       });
     })();
   </script>
