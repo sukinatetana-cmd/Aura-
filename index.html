@@ -15,7 +15,7 @@
   <title>Aura Luxury Cleaning — люксовий клінінг у Кременчуці</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://images.pexels.com">
+  <link rel="preconnect" href="https://images.unsplash.com">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
@@ -74,7 +74,7 @@
     .menu-toggle { display: none; width: 44px; height: 44px; border: 1px solid var(--line); background: transparent; font-size: 1.2rem; }
 
     .hero { min-height: 760px; min-height: max(720px, 100svh); position: relative; display: grid; align-items: center; overflow: hidden; isolation: isolate; background: #17191a; }
-    .hero-image { position: absolute; z-index: -3; inset: 0; background: url("https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?auto=compress&cs=tinysrgb&w=2200") center 52% / cover no-repeat; transform: scale(1.04); animation: hero-arrive 1.2s ease-out both; }
+    .hero-image { position: absolute; z-index: -3; inset: 0; background: url("https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2200&q=85") center 52% / cover no-repeat; transform: scale(1.04); animation: hero-arrive 1.2s ease-out both; }
     .hero::before { position: absolute; z-index: -2; inset: 0; background: linear-gradient(90deg, rgba(10,11,12,.98) 0%, rgba(10,11,12,.88) 43%, rgba(10,11,12,.43) 75%, rgba(10,11,12,.34) 100%), linear-gradient(0deg, rgba(10,11,12,.7), transparent 38%); content: ""; }
     .hero::after { position: absolute; z-index: -1; width: min(60vw, 720px); aspect-ratio: 1; right: 3%; top: 16%; border: 1px solid rgba(234,217,181,.18); border-radius: 50%; box-shadow: 0 0 0 56px rgba(234,217,181,.025), 0 0 0 112px rgba(234,217,181,.02); transform: translate3d(var(--ring-x, 0), var(--ring-y, 0), 0); transition: transform .2s linear; content: ""; }
     .hero-content { width: min(720px, 72%); padding-top: 92px; position: relative; z-index: 1; }
@@ -103,7 +103,7 @@
     .proof-item small { color: var(--muted); font-size: .68rem; }
 
     .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(52px, 9vw, 120px); align-items: center; }
-    .about-visual { min-height: 540px; position: relative; background: url("https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=1300") center / cover no-repeat; }
+    .about-visual { min-height: 540px; position: relative; background: url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1300&q=85") center / cover no-repeat; }
     .about-visual::before { position: absolute; inset: 18px -18px -18px 18px; z-index: -1; border: 1px solid var(--gold); content: ""; }
     .about-visual::after { position: absolute; inset: 45% 0 0; background: linear-gradient(transparent, rgba(0,0,0,.7)); content: ""; }
     .image-caption { position: absolute; z-index: 1; right: 22px; bottom: 20px; left: 22px; color: white; font: italic 1.35rem var(--serif); }
@@ -138,7 +138,7 @@
     .transformation { background: #151718; }
     .transform-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(44px, 8vw, 100px); align-items: center; }
     .compare { --split: 52%; min-height: 450px; position: relative; overflow: hidden; border: 1px solid var(--line); background: #232323; isolation: isolate; }
-    .compare-image { position: absolute; inset: 0; background: url("https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?auto=compress&cs=tinysrgb&w=1400") center / cover no-repeat; }
+    .compare-image { position: absolute; inset: 0; background: url("https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85") center / cover no-repeat; }
     .compare-before { filter: grayscale(.78) brightness(.57) contrast(.9); }
     .compare-after { clip-path: inset(0 calc(100% - var(--split)) 0 0); }
     .compare::after { position: absolute; z-index: 2; top: 0; bottom: 0; left: var(--split); width: 1px; background: white; box-shadow: 0 0 20px 2px rgba(255,255,255,.8); content: ""; pointer-events: none; }
@@ -153,13 +153,7 @@
 
     .configurator { background: linear-gradient(135deg, #181a1b, #101112); }
     .config-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 8vw, 100px); align-items: center; }
-    .room-card { min-height: 390px; position: relative; display: grid; place-items: center; overflow: hidden; border: 1px solid var(--line); background: radial-gradient(ellipse at 50% 25%, rgba(211,180,119,.13), transparent 60%), #141617; perspective: 900px; }
-    .room { width: min(68%, 390px); aspect-ratio: 1.2; position: relative; border: 1px solid rgba(234,217,181,.6); background: linear-gradient(145deg, rgba(234,217,181,.09), rgba(255,255,255,.015)); box-shadow: 24px 28px 80px rgba(0,0,0,.42), inset 0 0 50px rgba(211,180,119,.06); transform: rotateX(56deg) rotateZ(-34deg); transition: transform .5s ease; }
-    .room::before, .room::after { position: absolute; border: 1px solid rgba(234,217,181,.38); background: linear-gradient(135deg, rgba(211,180,119,.09), rgba(255,255,255,.015)); content: ""; }
-    .room::before { width: 100%; height: 50%; top: -50%; left: -1px; transform-origin: bottom; transform: skewY(-35deg); }
-    .room::after { width: 44%; height: 100%; top: -25%; right: -44%; transform: skewY(48deg); }
-    .room-window { position: absolute; z-index: 1; width: 32%; height: 36%; top: 15%; left: 26%; border: 1px solid var(--gold); background: linear-gradient(140deg, rgba(255,255,255,.36), rgba(211,180,119,.08)); }
-    .room-light { position: absolute; width: 70px; height: 70px; top: 20%; right: 19%; border-radius: 50%; background: var(--gold); filter: blur(45px); opacity: .35; }
+    .room-card { min-height: 390px; position: relative; display: grid; place-items: center; overflow: hidden; border: 1px solid var(--line); background: linear-gradient(0deg, rgba(10,11,12,.64), rgba(10,11,12,.08)), url("https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85") center / cover no-repeat; }
     .room-label { position: absolute; right: 20px; bottom: 28px; color: var(--gold-light); font-size: .62rem; letter-spacing: .17em; text-transform: uppercase; }
     .config-copy > p { color: var(--muted); }
     .config-fields { display: grid; gap: 22px; margin-top: 28px; }
@@ -388,8 +382,6 @@
     <section class="section configurator" id="showroom">
       <div class="container config-grid">
         <div class="room-card reveal" id="room-card" aria-label="Інтерактивна візуалізація приміщення">
-          <div class="room-light" aria-hidden="true"></div>
-          <div class="room" aria-hidden="true"><span class="room-window"></span></div>
           <span class="room-label">Aura · Кременчук</span>
         </div>
         <div class="config-copy reveal">
