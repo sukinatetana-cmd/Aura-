@@ -1,4 +1,3 @@
-<!doctype html>
 <html lang="uk">
 <head>
   <meta charset="utf-8">
@@ -433,8 +432,8 @@
           <form id="contact-form">
             <div class="form-grid">
               <div class="field"><label for="name">Як до вас звертатися</label><input id="name" name="name" type="text" autocomplete="name" required placeholder="Ваше ім’я"></div>
-              <div class="field"><label for="phone">Номер телефону</label><input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="+380"></div>
-              <div class="field"><label for="service">Послуга</label><select id="service" name="service"><option>Приватна резиденція</option><option>Після ремонту</option><option>Панорамні вікна</option><option>Догляд за інтер’єром</option><option>Персональний план</option></select></div>
+              <div class="field"><label for="phone">Номер телефону</label><input id="phone" name="contact" type="tel" autocomplete="tel" required placeholder="+380"></div>
+              <div class="field"><label for="service">Послуга</label><select id="service" name="project_type"><option>Приватна резиденція</option><option>Після ремонту</option><option>Панорамні вікна</option><option>Догляд за інтер’єром</option><option>Персональний план</option></select></div>
               <div class="field"><label for="area">Площа, якщо відома</label><input id="area" name="area" type="text" inputmode="numeric" placeholder="Наприклад, 120 м²"></div>
               <div class="field field--full"><label for="details">Коротко про ваш запит</label><textarea id="details" name="details" placeholder="Тип простору, бажаний час або важливі деталі"></textarea></div>
             </div>
@@ -543,22 +542,23 @@
       }));
 
       document.getElementById("year").textContent = String(new Date().getFullYear());
-      document.getElementById("contact-form").addEventListener("submit", event => {
+      document.getElementById("contact-form").addEventListener("submit", async event => {
         event.preventDefault();
         const form = event.currentTarget;
         if (!form.reportValidity()) return;
-        const data = new FormData(form);
-        const message = [
-          "Запит на приватний сервіс Aura Luxury Cleaning, Кременчук",
-          `Ім’я: ${data.get("name")}`,
-          `Телефон: ${data.get("phone")}`,
-          `Послуга: ${data.get("service")}`,
-          `Площа: ${data.get("area") || "не вказано"}`,
-          `Деталі: ${data.get("details") || "не вказано"}`
-        ].join("\n");
-        const shareUrl = `https://t.me/share/url?url=${encodeURIComponent("https://aura.cx.ua/")}&text=${encodeURIComponent(message)}`;
-        document.getElementById("form-status").textContent = "Відкриваємо Telegram. Перевірте текст і підтвердьте надсилання.";
-        window.open(shareUrl, "_blank", "noopener,noreferrer");
+        const status = document.getElementById("form-status");
+        try {
+          const response = await fetch("https://formspree.io/f/mqpbqynk", {
+            method: "POST",
+            body: new FormData(form),
+            headers: { Accept: "application/json" }
+          });
+          if (!response.ok) throw new Error("Form submission failed");
+          form.reset();
+          status.textContent = "Дякуємо, заявку прийнято!";
+        } catch (error) {
+          status.textContent = "Не вдалося надіслати заявку. Спробуйте ще раз.";
+        }
       });
     })();
   </script>
