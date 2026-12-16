@@ -132,21 +132,6 @@
     .experience-item h3 { margin: 0 0 5px; font-size: 1.45rem; }
     .experience-item p { margin: 0; color: var(--muted); font-size: .78rem; }
 
-    .transformation { background: #151718; }
-    .transform-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(44px, 8vw, 100px); align-items: center; }
-    .compare { --split: 52%; min-height: 450px; position: relative; overflow: hidden; border: 1px solid var(--line); background: #232323; isolation: isolate; }
-    .compare-image { position: absolute; inset: 0; background: url("https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85") center / cover no-repeat; }
-    .compare-before { filter: grayscale(.78) brightness(.57) contrast(.9); }
-    .compare-after { clip-path: inset(0 calc(100% - var(--split)) 0 0); }
-    .compare::after { position: absolute; z-index: 2; top: 0; bottom: 0; left: var(--split); width: 1px; background: white; box-shadow: 0 0 20px 2px rgba(255,255,255,.8); content: ""; pointer-events: none; }
-    .compare-handle { position: absolute; z-index: 3; top: 50%; left: var(--split); width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid white; border-radius: 50%; background: rgba(16,17,18,.75); color: white; transform: translate(-50%,-50%); pointer-events: none; }
-    .compare-label { position: absolute; z-index: 3; top: 18px; padding: 6px 10px; background: rgba(16,17,18,.72); color: white; font-size: .63rem; letter-spacing: .12em; text-transform: uppercase; }
-    .compare-label--before { left: 16px; }
-    .compare-label--after { right: 16px; }
-    .compare input { position: absolute; z-index: 4; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; }
-    .compare-hint { margin: 12px 0 0; color: var(--muted); font-size: .68rem; }
-    .transform-copy p { color: var(--muted); }
-    .transform-copy .button { margin-top: 12px; }
 
     .configurator { background: linear-gradient(135deg, #181a1b, #101112); }
     .config-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 8vw, 100px); align-items: center; }
@@ -224,14 +209,13 @@
       .proof-grid { grid-template-columns: 1fr; padding-block: 4px; }
       .proof-item { min-height: 74px; padding: 13px 4px; }
       .proof-item + .proof-item { border-top: 1px solid var(--line); border-left: 0; }
-      .about-grid, .experience-grid, .transform-grid, .config-grid, .contact-grid { grid-template-columns: 1fr; }
+      .about-grid, .experience-grid, .config-grid, .contact-grid { grid-template-columns: 1fr; }
       .about-grid { gap: 45px; }
       .about-visual { min-height: 370px; margin-right: 10px; }
       .service-grid { grid-template-columns: 1fr; }
       .service-card { min-height: 250px; }
       .service-icon { margin: 27px 0 16px; }
       .experience-grid { gap: 28px; }
-      .compare { min-height: 350px; }
       .room-card { min-height: 320px; }
       .contact-grid { gap: 34px; }
       .form-grid { grid-template-columns: 1fr; }
@@ -255,7 +239,6 @@
       <ul class="nav-links" id="primary-menu">
         <li><a href="#experience">Філософія</a></li>
         <li><a href="#services">Послуги</a></li>
-        <li><a href="#result">Результат</a></li>
         <li><a href="#contact">Контакти</a></li>
       </ul>
       <div class="nav-right">
@@ -268,7 +251,7 @@
 
   <main>
     <section class="hero" id="home" aria-labelledby="hero-title">
-      <video class="hero-video" autoplay muted loop playsinline aria-hidden="true" poster="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;fit=crop&amp;w=2200&amp;q=85">
+      <video class="hero-video" autoplay muted loop playsinline aria-hidden="true">
         <source src="https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4" type="video/mp4">
       </video>
       <div class="container">
@@ -352,26 +335,6 @@
       </div>
     </section>
 
-    <section class="section transformation" id="result">
-      <div class="container transform-grid">
-        <div class="compare reveal" id="compare" aria-label="Інтерактивний демонстраційний повзунок">
-          <div class="compare-image compare-before" aria-hidden="true"></div>
-          <div class="compare-image compare-after" aria-hidden="true"></div>
-          <span class="compare-label compare-label--before">До</span>
-          <span class="compare-label compare-label--after">Після</span>
-          <span class="compare-handle" aria-hidden="true">↔</span>
-          <input id="compare-range" type="range" min="0" max="100" value="52" aria-label="Перетягніть, щоб порівняти демонстраційні зображення">
-        </div>
-        <div class="transform-copy reveal">
-          <span class="eyebrow">Результат у деталях</span>
-          <h2>Чистота, яку видно</h2>
-          <p>Перетягніть повзунок, щоб побачити роботу інтерактивного порівняння. Зображення на цьому макеті — демонстраційне, а не документальне фото одного об’єкта до та після прибирання.</p>
-          <p>Для кожної оселі ми узгоджуємо очікуваний результат і перелік робіт до початку сервісу.</p>
-          <a class="button button--quiet" href="#contact">Обговорити результат</a>
-          <p class="compare-hint">Рухайте повзунок або натисніть на зображення.</p>
-        </div>
-      </div>
-    </section>
 
     <section class="section configurator" id="showroom">
       <div class="container config-grid">
@@ -488,18 +451,6 @@
       } else {
         document.querySelectorAll(".reveal").forEach(element => element.classList.add("visible"));
       }
-
-      const compare = document.getElementById("compare");
-      const compareRange = document.getElementById("compare-range");
-      const updateCompare = () => compare.style.setProperty("--split", `${compareRange.value}%`);
-      compareRange.addEventListener("input", updateCompare);
-      compare.addEventListener("pointerdown", event => {
-        if (event.target === compareRange) return;
-        const bounds = compare.getBoundingClientRect();
-        compareRange.value = String(Math.round(Math.min(1, Math.max(0, (event.clientX - bounds.left) / bounds.width)) * 100));
-        updateCompare();
-      });
-      updateCompare();
 
       const areaRange = document.getElementById("area-range");
       const areaOutput = document.getElementById("area-output");
