@@ -75,8 +75,7 @@
     .hero { min-height: 760px; min-height: max(720px, 100svh); position: relative; display: grid; align-items: center; overflow: hidden; isolation: isolate; background: var(--bg); }
     .hero-video { position: absolute; z-index: -3; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 58% 52%; opacity: 0; transition: opacity .35s ease; }
     .hero-video.is-playing { opacity: 1; }
-    .hero-overlay { position: absolute; z-index: -2; inset: 0; background: rgba(20, 20, 20, .72); visibility: hidden; pointer-events: none; }
-    .hero-video.is-playing + .hero-overlay { visibility: visible; }
+    .hero-overlay { position: absolute; z-index: -2; inset: 0; background: rgba(20, 20, 20, .72); pointer-events: none; }
     .hero-content { width: min(720px, 72%); padding-top: 92px; position: relative; z-index: 1; }
     .hero-kicker { color: var(--gold-light); font-size: .68rem; font-weight: 700; letter-spacing: .19em; text-transform: uppercase; }
     .hero h1 { margin: 24px 0; font-size: clamp(4.5rem, 9.5vw, 9.4rem); line-height: .78; letter-spacing: -.055em; }
@@ -136,8 +135,9 @@
 
     .configurator { background: var(--bg); }
     .config-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 8vw, 100px); align-items: center; }
-    .room-card { min-height: 390px; position: relative; display: grid; place-items: center; overflow: hidden; border: 1px solid var(--line); background: url("https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85") center / cover no-repeat; }
-    .room-label { position: absolute; right: 20px; bottom: 28px; color: var(--gold-light); font-size: .62rem; letter-spacing: .17em; text-transform: uppercase; }
+    .room-card { min-height: 390px; position: relative; display: grid; place-items: center; overflow: hidden; border: 1px solid var(--line); }
+    .room-card-image { position: absolute; z-index: 0; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .room-label { position: absolute; z-index: 1; right: 20px; bottom: 28px; color: var(--gold-light); font-size: .62rem; letter-spacing: .17em; text-transform: uppercase; }
     .config-copy > p { color: var(--muted); }
     .config-fields { display: grid; gap: 16px; margin-top: 22px; }
     .config-fields label { display: flex; justify-content: space-between; gap: 14px; margin-bottom: 10px; color: #e8e5de; font-size: .78rem; }
@@ -367,6 +367,7 @@
     <section class="section configurator" id="showroom">
       <div class="container config-grid">
         <div class="room-card reveal" id="room-card" aria-label="Інтерактивна візуалізація приміщення">
+          <img class="room-card-image" src="https://unsplash.com" alt="Світлий преміальний інтер'єр">
           <span class="room-label">Aura · Кременчук</span>
         </div>
         <div class="config-copy reveal">
