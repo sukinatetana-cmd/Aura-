@@ -61,8 +61,7 @@
     .header.scrolled, .header.menu-active { border-color: var(--line); background: var(--bg); }
     .nav { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
     .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; font-size: .78rem; font-weight: 700; letter-spacing: .18em; }
-    .brand-mark { width: 39px; height: 39px; display: grid; place-items: center; color: var(--gold); }
-    .brand-mark img { width: 100%; height: 100%; }
+    .brand-mark { width: 39px; height: 39px; display: grid; place-items: center; border: 1px solid var(--gold); color: var(--gold); font: 500 1.65rem/1 var(--serif); }
     .brand-name { display: grid; line-height: 1.2; }
     .brand-name small { margin-top: 4px; color: var(--muted); font-size: .54rem; letter-spacing: .24em; }
     .nav-right, .nav-links { display: flex; align-items: center; gap: clamp(16px, 2.4vw, 32px); }
@@ -74,6 +73,7 @@
     .menu-toggle { display: none; width: 44px; height: 44px; border: 1px solid var(--line); background: transparent; font-size: 1.2rem; }
 
     .hero { min-height: 760px; min-height: max(720px, 100svh); position: relative; display: grid; align-items: center; overflow: hidden; isolation: isolate; background: var(--bg); }
+    .hero-emblem { position: absolute; z-index: 1; top: 132px; left: 50%; width: 112px; height: 112px; transform: translateX(-50%); pointer-events: none; }
     .hero-video { position: absolute; z-index: -3; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 58% 52%; opacity: 0; transition: opacity .35s ease; }
     .hero-video.is-playing { opacity: 1; }
     .hero-overlay { position: absolute; z-index: -2; inset: 0; background: rgba(20, 20, 20, .72); pointer-events: none; }
@@ -209,6 +209,7 @@
       .nav { min-height: 70px; }
       .brand { font-size: .7rem; }
       .brand-mark { width: 35px; height: 35px; }
+      .hero-emblem { top: 92px; width: 82px; height: 82px; }
       .nav-city, .nav-phone { display: none; }
       .menu-toggle { display: grid; place-items: center; }
       .nav-links { position: fixed; inset: 70px 0 auto; display: grid; gap: 0; max-height: 0; overflow: hidden; padding: 0 22px; background: var(--bg); border-bottom: 1px solid transparent; transition: max-height .3s, padding .3s, border-color .3s; }
@@ -259,7 +260,7 @@
   <header class="header" id="header">
     <nav class="nav container" aria-label="Головна навігація">
       <a class="brand" href="#home" aria-label="Aura Luxury Cleaning — на головну">
-        <span class="brand-mark" aria-hidden="true"><img src="aura-logo.svg" alt=""></span>
+        <span class="brand-mark" aria-hidden="true">A</span>
         <span class="brand-name">AURA<small>LUXURY CLEANING</small></span>
       </a>
       <ul class="nav-links" id="primary-menu">
@@ -283,6 +284,7 @@
         <source src="https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4" type="video/mp4">
       </video>
       <div class="hero-overlay" aria-hidden="true"></div>
+      <img class="hero-emblem" src="aura-logo.svg" alt="">
       <div class="container">
         <div class="hero-content">
           <span class="hero-kicker">Приватний сервіс · Кременчук</span>
