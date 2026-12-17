@@ -2,7 +2,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101112">
+  <meta name="theme-color" content="#0d1117">
   <meta name="description" content="Aura Luxury Cleaning — приватний преміальний клінінг у Кременчуці, Горішніх Плавнях і Власівці. Делікатний догляд за будинками, пентхаусами та інтер’єрами.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://aura.cx.ua/">
@@ -23,10 +23,10 @@
       --muted: #aaa8a1;
       --gold: #d3b477;
       --gold-light: #ead9b5;
-      --bg: #1d1d1d;
-      --panel: #1d1d1d;
-      --panel-light: #232323;
-      --line: rgba(234, 217, 181, .19);
+      --bg: #0d1117;
+      --panel: #161b22;
+      --panel-light: #161b22;
+      --line: #30363d;
       --serif: "Cormorant Garamond", Georgia, serif;
       --sans: "Manrope", Arial, sans-serif;
       --container: 1180px;
@@ -70,7 +70,7 @@
     .nav-links a:hover { color: var(--gold); }
     .nav-city { display: block; color: var(--gold-light); font-size: .58rem; letter-spacing: .13em; text-align: right; text-transform: uppercase; }
     .nav-phone { color: var(--ink); font-size: .78rem; font-weight: 700; text-decoration: none; white-space: nowrap; }
-    .menu-toggle { display: none; width: 44px; height: 44px; border: 1px solid var(--line); background: transparent; font-size: 1.2rem; }
+    .menu-toggle { display: none; width: 44px; height: 44px; border: 1px solid var(--line); background: var(--panel); font-size: 1.2rem; }
 
     .hero { min-height: 760px; min-height: max(720px, 100svh); position: relative; display: grid; align-items: center; overflow: hidden; isolation: isolate; background: var(--bg); }
     .hero-emblem { position: absolute; z-index: 1; top: 132px; left: 50%; width: 112px; height: 112px; transform: translateX(-50%); pointer-events: none; }
@@ -212,9 +212,9 @@
       .hero-emblem { top: 92px; width: 82px; height: 82px; }
       .nav-city, .nav-phone { display: none; }
       .menu-toggle { display: grid; place-items: center; }
-      .nav-links { position: fixed; inset: 70px 0 auto; display: grid; gap: 0; max-height: 0; overflow: hidden; padding: 0 22px; background: var(--bg); border-bottom: 1px solid transparent; transition: max-height .3s, padding .3s, border-color .3s; }
+      .nav-links { position: fixed; inset: 70px 0 auto; display: grid; gap: 0; max-height: 0; overflow: hidden; padding: 0 22px; background: var(--panel); border-bottom: 1px solid transparent; transition: max-height .3s, padding .3s, border-color .3s; }
       .nav-links.is-open { max-height: 330px; padding-block: 10px 22px; border-color: var(--line); }
-      .nav-links li { border-top: 1px solid rgba(255,255,255,.07); }
+      .nav-links li { border-top: 1px solid var(--line); }
       .nav-links a { display: block; padding: 13px 0; font-size: .7rem; }
       .hero { min-height: 760px; min-height: max(690px, 100svh); align-items: end; }
       .hero-content { width: 100%; padding: 0 0 38px; }
