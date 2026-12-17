@@ -43,7 +43,7 @@
     :focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
     ::selection { color: var(--bg); background: var(--gold-light); }
     .container { width: min(var(--container), calc(100% - 48px)); margin-inline: auto; }
-    .section { padding-block: 96px; }
+    .section { padding-block: 48px; }
     .eyebrow { display: inline-flex; align-items: center; gap: 12px; color: var(--gold); font-size: .68rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
     .eyebrow::before { width: 32px; height: 1px; background: currentColor; content: ""; }
     h1, h2, h3, p { margin-top: 0; }
@@ -75,7 +75,6 @@
     .hero { min-height: 760px; min-height: max(720px, 100svh); position: relative; display: grid; align-items: center; overflow: hidden; isolation: isolate; background: var(--bg); }
     .hero-video { position: absolute; z-index: -3; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 58% 52%; opacity: 0; transition: opacity .35s ease; }
     .hero-video.is-playing { opacity: 1; }
-    .hero::before { position: absolute; z-index: -2; inset: 0; background: linear-gradient(90deg, rgba(29,29,29,.98) 0%, rgba(29,29,29,.88) 43%, rgba(29,29,29,.43) 75%, rgba(29,29,29,.34) 100%), linear-gradient(0deg, rgba(29,29,29,.7), transparent 38%); content: ""; }
     .hero-content { width: min(720px, 72%); padding-top: 92px; position: relative; z-index: 1; }
     .hero-kicker { color: var(--gold-light); font-size: .68rem; font-weight: 700; letter-spacing: .19em; text-transform: uppercase; }
     .hero h1 { margin: 24px 0; font-size: clamp(4.5rem, 9.5vw, 9.4rem); line-height: .78; letter-spacing: -.055em; }
@@ -135,7 +134,7 @@
 
     .configurator { background: var(--bg); }
     .config-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 8vw, 100px); align-items: center; }
-    .room-card { min-height: 390px; position: relative; display: grid; place-items: center; overflow: hidden; border: 1px solid var(--line); background: url("https://images.pexels.com/photos/145661/pexels-photo-145661.jpeg?auto=compress&cs=tinysrgb&w=1400") center / cover no-repeat; }
+    .room-card { min-height: 390px; position: relative; display: grid; place-items: center; overflow: hidden; border: 1px solid var(--line); background: url("https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=1400") center / cover no-repeat; }
     .room-label { position: absolute; right: 20px; bottom: 28px; color: var(--gold-light); font-size: .62rem; letter-spacing: .17em; text-transform: uppercase; }
     .config-copy > p { color: var(--muted); }
     .config-fields { display: grid; gap: 16px; margin-top: 22px; }
@@ -150,9 +149,9 @@
 
     .prices { border-block: 1px solid var(--line); background: var(--bg); }
     .price-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-    .price-card { min-height: 150px; display: flex; flex-direction: column; justify-content: space-between; padding: 24px; border: 1px solid var(--line); background: var(--panel-light); }
+    .price-card { min-height: 120px; display: flex; flex-direction: column; justify-content: space-between; padding: 18px; border: 1px solid var(--line); background: var(--panel-light); }
     .price-card span { color: var(--gold-light); font-size: .68rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
-    .price-card strong { margin-top: 18px; color: var(--ink); font: 500 clamp(1.55rem, 3vw, 2.25rem)/1.1 var(--serif); }
+    .price-card strong { margin-top: 8px; color: var(--ink); font: 500 clamp(1.55rem, 3vw, 2.25rem)/1.1 var(--serif); }
     .price-discounts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 14px; }
     .price-discount { padding: 18px 22px; border: 1px solid rgba(211,180,119,.52); background: var(--panel-light); color: var(--gold-light); text-align: center; font-size: .78rem; font-weight: 700; letter-spacing: .04em; }
     .price-locations { margin: 22px 0 0; color: var(--muted); text-align: center; font-size: .76rem; }
@@ -203,7 +202,7 @@
     @media (max-width: 760px) {
       html { scroll-padding-top: 72px; }
       .container { width: min(100% - 36px, 560px); }
-      .section { padding-block: 58px; }
+      .section { padding-block: 29px; }
       .nav { min-height: 70px; }
       .brand { font-size: .7rem; }
       .brand-mark { width: 35px; height: 35px; }
@@ -214,7 +213,6 @@
       .nav-links li { border-top: 1px solid rgba(255,255,255,.07); }
       .nav-links a { display: block; padding: 13px 0; font-size: .7rem; }
       .hero { min-height: 760px; min-height: max(690px, 100svh); align-items: end; }
-      .hero::before { background: linear-gradient(0deg, rgba(29,29,29,.98) 0%, rgba(29,29,29,.84) 48%, rgba(29,29,29,.25) 100%); }
       .hero-content { width: 100%; padding: 0 0 38px; }
       .hero h1 { margin: 18px 0; font-size: clamp(4rem, 18vw, 6.4rem); }
       .hero-copy { max-width: 460px; font-size: .9rem; }
@@ -237,7 +235,7 @@
       .room-card { min-height: 320px; }
       .contact-grid { gap: 34px; }
       .price-grid { grid-template-columns: 1fr; }
-      .price-card { min-height: 135px; }
+      .price-card { min-height: 105px; }
       .price-discounts { grid-template-columns: 1fr; }
       .chemistry-grid { grid-template-columns: 1fr; gap: 28px; }
       .chemistry-list { grid-template-columns: 1fr; }
