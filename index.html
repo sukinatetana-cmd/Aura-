@@ -61,7 +61,8 @@
     .header.scrolled, .header.menu-active { border-color: var(--line); background: var(--bg); }
     .nav { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
     .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; font-size: .78rem; font-weight: 700; letter-spacing: .18em; }
-    .brand-mark { width: 39px; height: 39px; display: grid; place-items: center; border: 1px solid var(--gold); color: var(--gold); font: 500 1.65rem/1 var(--serif); }
+    .brand-mark { width: 39px; height: 39px; display: grid; place-items: center; color: var(--gold); }
+    .brand-mark img { width: 100%; height: 100%; }
     .brand-name { display: grid; line-height: 1.2; }
     .brand-name small { margin-top: 4px; color: var(--muted); font-size: .54rem; letter-spacing: .24em; }
     .nav-right, .nav-links { display: flex; align-items: center; gap: clamp(16px, 2.4vw, 32px); }
@@ -258,7 +259,7 @@
   <header class="header" id="header">
     <nav class="nav container" aria-label="Головна навігація">
       <a class="brand" href="#home" aria-label="Aura Luxury Cleaning — на головну">
-        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-mark" aria-hidden="true"><img src="aura-logo.svg" alt=""></span>
         <span class="brand-name">AURA<small>LUXURY CLEANING</small></span>
       </a>
       <ul class="nav-links" id="primary-menu">
