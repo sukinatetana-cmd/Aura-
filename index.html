@@ -75,6 +75,8 @@
     .hero { min-height: 760px; min-height: max(720px, 100svh); position: relative; display: grid; align-items: center; overflow: hidden; isolation: isolate; background: var(--bg); }
     .hero-video { position: absolute; z-index: -3; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 58% 52%; opacity: 0; transition: opacity .35s ease; }
     .hero-video.is-playing { opacity: 1; }
+    .hero-overlay { position: absolute; z-index: -2; inset: 0; background: rgba(20, 20, 20, .72); visibility: hidden; pointer-events: none; }
+    .hero-video.is-playing + .hero-overlay { visibility: visible; }
     .hero-content { width: min(720px, 72%); padding-top: 92px; position: relative; z-index: 1; }
     .hero-kicker { color: var(--gold-light); font-size: .68rem; font-weight: 700; letter-spacing: .19em; text-transform: uppercase; }
     .hero h1 { margin: 24px 0; font-size: clamp(4.5rem, 9.5vw, 9.4rem); line-height: .78; letter-spacing: -.055em; }
@@ -134,7 +136,7 @@
 
     .configurator { background: var(--bg); }
     .config-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 8vw, 100px); align-items: center; }
-    .room-card { min-height: 390px; position: relative; display: grid; place-items: center; overflow: hidden; border: 1px solid var(--line); background: url("https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=1400") center / cover no-repeat; }
+    .room-card { min-height: 390px; position: relative; display: grid; place-items: center; overflow: hidden; border: 1px solid var(--line); background: url("https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85") center / cover no-repeat; }
     .room-label { position: absolute; right: 20px; bottom: 28px; color: var(--gold-light); font-size: .62rem; letter-spacing: .17em; text-transform: uppercase; }
     .config-copy > p { color: var(--muted); }
     .config-fields { display: grid; gap: 16px; margin-top: 22px; }
@@ -279,6 +281,7 @@
       <video class="hero-video" autoplay muted loop playsinline aria-hidden="true">
         <source src="https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4" type="video/mp4">
       </video>
+      <div class="hero-overlay" aria-hidden="true"></div>
       <div class="container">
         <div class="hero-content">
           <span class="hero-kicker">Приватний сервіс · Кременчук</span>
