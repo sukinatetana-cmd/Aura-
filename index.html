@@ -241,10 +241,10 @@
       .experience-grid { gap: 28px; }
       .room-card { min-height: 320px; }
       .contact-grid { gap: 34px; }
-      .price-grid { grid-template-columns: 1fr; }
+      .price-grid { grid-template-columns: repeat(2, 1fr); }
       .price-card { min-height: 105px; }
       .price-card:nth-last-child(-n + 3) { border-bottom: 0; }
-      .price-card:last-child { border-bottom: 1px solid var(--line); }
+      .price-card:nth-last-child(-n + 2) { border-bottom: 1px solid var(--line); }
       .price-discounts { grid-template-columns: 1fr; }
       .chemistry-grid { grid-template-columns: 1fr; gap: 28px; }
       .chemistry-list { grid-template-columns: 1fr; }
