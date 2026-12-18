@@ -77,7 +77,7 @@
     .hero-video { position: absolute; z-index: -3; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 58% 52%; opacity: 0; transition: opacity .35s ease; }
     .hero-video.is-playing { opacity: 1; }
     .hero-overlay { position: absolute; z-index: -2; inset: 0; background: linear-gradient(to top, rgba(13, 17, 23, .9), rgba(13, 20, 30, .58) 52%, rgba(13, 20, 30, .55)), linear-gradient(90deg, rgba(10, 15, 23, .48), transparent 75%); pointer-events: none; }
-    .hero-overlay::after { position: absolute; inset: auto 0 0; height: 12px; background: var(--bg); content: ""; }
+    .hero-overlay::after { position: absolute; inset: auto 0 0; height: max(12px, calc((max(720px, 100svh) - 652px) / 2)); background: var(--panel-light); content: ""; }
     .hero-content { width: min(720px, 72%); padding-top: 92px; position: relative; z-index: 1; }
     .hero-kicker { color: var(--gold-light); font-size: .68rem; font-weight: 700; letter-spacing: .19em; text-transform: uppercase; }
     .hero h1 { margin: 24px 0; font-size: clamp(4.5rem, 9.5vw, 9.4rem); line-height: .78; letter-spacing: -.055em; }
@@ -205,6 +205,7 @@
       .nav-links { gap: 15px; }
       .nav-links a { font-size: .6rem; }
       .service-grid { grid-template-columns: repeat(2, 1fr); }
+      .hero-overlay::after { height: max(12px, calc((max(720px, 100svh) - 540px) / 2)); }
     }
     @media (max-width: 760px) {
       html { scroll-padding-top: 72px; }
@@ -222,6 +223,7 @@
       .nav-links a { display: block; padding: 13px 0; font-size: .7rem; }
       .hero { min-height: 760px; min-height: max(690px, 100svh); align-items: end; }
       .hero-content { width: 100%; padding: 0 0 38px; }
+      .hero-overlay::after { height: 38px; }
       .hero h1 { margin: 18px 0; font-size: clamp(4rem, 18vw, 6.4rem); }
       .hero-copy { max-width: 460px; font-size: .9rem; }
       .hero-actions { max-width: 390px; }
