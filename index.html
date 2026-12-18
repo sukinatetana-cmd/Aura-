@@ -76,7 +76,7 @@
     .hero-emblem { position: absolute; z-index: 1; top: 132px; left: 50%; width: 112px; height: 112px; transform: translateX(-50%); object-fit: contain; pointer-events: none; }
     .hero-video { position: absolute; z-index: -3; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 58% 52%; opacity: 0; transition: opacity .35s ease; }
     .hero-video.is-playing { opacity: 1; }
-    .hero-overlay { position: absolute; z-index: -2; inset: 0; background: radial-gradient(ellipse at 70% 28%, rgba(147, 164, 185, .2), transparent 46%), linear-gradient(112deg, rgba(10, 16, 25, .86), rgba(34, 47, 63, .62) 52%, rgba(9, 14, 22, .88)); pointer-events: none; }
+    .hero-overlay { position: absolute; z-index: -2; inset: 0; background: linear-gradient(to top, rgba(8, 12, 18, .72), rgba(8, 12, 18, .34) 48%, rgba(8, 12, 18, .08)), linear-gradient(90deg, rgba(8, 12, 18, .24), transparent 68%); pointer-events: none; }
     .hero-content { width: min(720px, 72%); padding-top: 92px; position: relative; z-index: 1; }
     .hero-kicker { color: var(--gold-light); font-size: .68rem; font-weight: 700; letter-spacing: .19em; text-transform: uppercase; }
     .hero h1 { margin: 24px 0; font-size: clamp(4.5rem, 9.5vw, 9.4rem); line-height: .78; letter-spacing: -.055em; }
@@ -153,8 +153,9 @@
     .config-copy .button { margin-top: 22px; }
 
     .prices { border-block: 1px solid var(--line); background: var(--bg); }
-    .price-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-    .price-card { min-height: 120px; display: flex; flex-direction: column; justify-content: space-between; padding: 18px; border: 1px solid var(--line); background: var(--panel-light); }
+    .price-grid { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 14px; }
+    .price-card { min-height: 120px; display: flex; flex-direction: column; justify-content: space-between; padding: 18px; border: 0; border-top: 1px solid var(--line); background: transparent; }
+    .price-card:nth-last-child(-n + 3) { border-bottom: 1px solid var(--line); }
     .price-card span { color: var(--gold-light); font-size: .68rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
     .price-card strong { margin-top: 8px; color: var(--ink); font: 500 clamp(1.55rem, 3vw, 2.25rem)/1.1 var(--serif); }
     .price-discounts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 14px; }
@@ -242,6 +243,8 @@
       .contact-grid { gap: 34px; }
       .price-grid { grid-template-columns: 1fr; }
       .price-card { min-height: 105px; }
+      .price-card:nth-last-child(-n + 3) { border-bottom: 0; }
+      .price-card:last-child { border-bottom: 1px solid var(--line); }
       .price-discounts { grid-template-columns: 1fr; }
       .chemistry-grid { grid-template-columns: 1fr; gap: 28px; }
       .chemistry-list { grid-template-columns: 1fr; }
