@@ -1,3 +1,4 @@
+<!doctype html>
 <html lang="uk">
 <head>
   <meta charset="utf-8">
@@ -12,10 +13,11 @@
   <meta property="og:description" content="Бездоганність, яку ви відчуваєте. Приватний клінінг у Кременчуці, Горішніх Плавнях і Власівці.">
   <meta property="og:url" content="https://aura.cx.ua/">
   <title>Aura Luxury Cleaning — люксовий клінінг у Кременчуці</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230d1117'/%3E%3Ctext x='32' y='49' text-anchor='middle' font-family='serif' font-size='50' fill='%23d3b477'%3EA%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://images.unsplash.com">
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
   <style>
     :root {
       color-scheme: dark;
@@ -103,6 +105,7 @@
 
     .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(52px, 9vw, 120px); align-items: center; }
     .about-visual { min-height: 540px; position: relative; background: url("assets/feature-space.jpeg") center / cover no-repeat; }
+    .about-visual { background-image: image-set(url("assets/feature-space.webp") type("image/webp"), url("assets/feature-space.jpeg") type("image/jpeg")); }
     .about-visual::before { position: absolute; inset: 18px -18px -18px 18px; z-index: -1; border: 1px solid var(--gold); content: ""; }
     .about-visual::after { position: absolute; inset: 45% 0 0; background: linear-gradient(transparent, rgba(0,0,0,.7)); content: ""; }
     .image-caption { position: absolute; z-index: 1; right: 22px; bottom: 20px; left: 22px; color: white; font: italic 1.35rem var(--serif); }
@@ -291,7 +294,7 @@
         <source src="https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4" type="video/mp4">
       </video>
       <div class="hero-overlay" aria-hidden="true"></div>
-      <img class="hero-emblem" src="assets/aura-emblem.png" alt="" aria-hidden="true">
+      <picture><source srcset="assets/aura-emblem-288.webp" type="image/webp"><img class="hero-emblem" src="assets/aura-emblem.png" width="607" height="599" alt="" aria-hidden="true"></picture>
       <div class="container">
         <div class="hero-content">
           <span class="hero-kicker">Приватний сервіс · Кременчук</span>
@@ -377,7 +380,10 @@
     <section class="section configurator" id="showroom">
       <div class="container config-grid">
         <div class="room-card reveal" id="room-card" aria-label="Інтерактивна візуалізація приміщення">
-          <img class="room-card-image" src="assets/meditation-window.png" alt="Жінка медитує біля панорамного вікна">
+          <picture>
+            <source type="image/webp" srcset="assets/meditation-window-480.webp 480w, assets/meditation-window-939.webp 939w" sizes="(max-width: 760px) calc(100vw - 36px), 540px">
+            <img class="room-card-image" src="assets/meditation-window.png" width="939" height="1675" loading="lazy" decoding="async" alt="Жінка медитує біля панорамного вікна">
+          </picture>
           <span class="room-label">Aura · Кременчук</span>
         </div>
         <div class="config-copy reveal">
@@ -519,7 +525,14 @@
       });
       menu.querySelectorAll("a").forEach(link => link.addEventListener("click", closeMenu));
 
-      const updateHeader = () => header.classList.toggle("scrolled", window.scrollY > 24);
+      let headerScrolled = false;
+      const updateHeader = () => {
+        const scrolled = window.scrollY > 24;
+        if (scrolled !== headerScrolled) {
+          headerScrolled = scrolled;
+          header.classList.toggle("scrolled", scrolled);
+        }
+      };
       updateHeader();
       window.addEventListener("scroll", updateHeader, { passive: true });
 
