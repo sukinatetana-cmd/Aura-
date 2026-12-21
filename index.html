@@ -23,7 +23,7 @@
     :root {
       color-scheme: light;
       --ink: #181715;
-      --muted: #6d6962;
+      --muted: #6b675f;
       --gold: #b89a61;
       --gold-dark: #7d6036;
       --gold-light: #d6bd8b;
@@ -49,6 +49,7 @@
     button, input, select, textarea { font: inherit; }
     button { color: inherit; }
     :focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+    .proof :focus-visible, .experience :focus-visible, .configurator :focus-visible, .prices :focus-visible { outline-color: var(--gold-dark); }
     ::selection { color: var(--bg); background: var(--gold-light); }
     .container { width: min(var(--container), calc(100% - 48px)); margin-inline: auto; }
     .section { padding-block: 56px; }
@@ -85,7 +86,7 @@
     .hero { min-height: 760px; min-height: max(720px, 94svh); position: relative; display: grid; align-items: center; overflow: hidden; isolation: isolate; background: var(--charcoal); color: var(--white); }
     .hero-video { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 50%; opacity: 1; }
     .hero-video.is-playing { opacity: 1; }
-    .hero-overlay { position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, rgba(13,13,14,.62), rgba(13,13,14,.48) 56%, rgba(13,13,14,.40)), linear-gradient(0deg, rgba(13,13,14,.45), transparent 68%); pointer-events: none; }
+    .hero-overlay { position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, rgba(13,13,14,.84), rgba(13,13,14,.80) 56%, rgba(13,13,14,.74)), linear-gradient(0deg, rgba(13,13,14,.55), transparent 68%); pointer-events: none; }
     .hero-content { width: min(720px, 72%); padding-top: 120px; position: relative; z-index: 1; }
     .hero-kicker { color: var(--gold-light); font-size: .68rem; font-weight: 500; letter-spacing: .19em; text-transform: uppercase; }
     .hero h1 { margin: 24px 0; font-size: clamp(4.5rem, 9.5vw, 9.4rem); line-height: .88; letter-spacing: -.055em; }
@@ -141,7 +142,7 @@
     .experience-lead { color: var(--muted); font-size: 1rem; }
     .experience-list { display: grid; gap: 24px; }
     .experience-item { display: grid; grid-template-columns: 54px 1fr; gap: 16px; padding: 0; }
-    .experience-item > span { color: var(--gold); font: 1.8rem var(--serif); }
+    .experience-item > span { color: var(--gold-dark); font: 1.8rem var(--serif); }
     .experience-item h3 { margin: 0 0 5px; font-size: 1.45rem; }
     .experience-item p { margin: 0; color: var(--muted); font-size: .78rem; }
 
@@ -153,7 +154,7 @@
     .config-fields { display: grid; gap: 16px; margin-top: 22px; }
     .config-fields label { display: flex; justify-content: space-between; gap: 14px; margin-bottom: 10px; color: var(--ink); font-size: .78rem; }
     .config-fields output { color: var(--gold-dark); font-weight: 500; }
-    input[type="range"] { width: 100%; accent-color: var(--gold); }
+    input[type="range"] { width: 100%; accent-color: var(--gold-dark); }
     .room-options { display: flex; flex-wrap: wrap; gap: 8px; }
     .room-option { padding: 9px 0; margin-right: 18px; border: 0; background: transparent; color: var(--muted); font-size: .75rem; cursor: pointer; transition: color .2s; }
     .room-option[aria-pressed="true"], .room-option:hover { color: var(--gold-dark); }
@@ -196,7 +197,7 @@
     .field label { color: rgba(250,248,244,.76); font-size: .68rem; font-weight: 500; }
     .field input, .field select, .field textarea { width: 100%; min-height: 48px; padding: 11px 13px; border: 1px solid var(--line); border-radius: 0; background: rgba(255,255,255,.04); color: var(--white); }
     .field textarea { min-height: 92px; resize: vertical; }
-    .field input::placeholder, .field textarea::placeholder { color: rgba(250,248,244,.42); }
+    .field input::placeholder, .field textarea::placeholder { color: rgba(250,248,244,.58); }
     .field select option { background: var(--graphite); color: var(--white); }
     .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--gold); outline: 1px solid var(--gold); }
     .contact-panel .button { width: 100%; margin-top: 18px; }
@@ -359,22 +360,22 @@
         <div class="service-grid">
           <article class="service-card reveal">
             <picture class="service-card-media">
-              <source type="image/webp" srcset="assets/1000008577-480.webp 480w, assets/1000008577-720.webp 720w" sizes="(max-width: 596px) calc(100vw - 36px), (max-width: 760px) 560px, (max-width: 1000px) calc((100vw - 76px) / 2), (max-width: 1287px) calc((100vw - 132px) / 4), 289px">
-              <img src="assets/1000008577-720.webp" srcset="assets/1000008577-480.webp 480w, assets/1000008577-720.webp 720w" sizes="(max-width: 596px) calc(100vw - 36px), (max-width: 760px) 560px, (max-width: 1000px) calc((100vw - 76px) / 2), (max-width: 1287px) calc((100vw - 132px) / 4), 289px" width="735" height="919" loading="lazy" decoding="async" alt="Дбайливе прибирання вітальні: очищення столу та догляд за інтер’єром">
+              <source type="image/webp" srcset="assets/1000008577-360.webp 360w, assets/1000008577-480.webp 480w, assets/1000008577-720.webp 720w" sizes="(max-width: 596px) calc(100vw - 36px), (max-width: 760px) 560px, (max-width: 1000px) calc((100vw - 76px) / 2), (max-width: 1287px) calc((100vw - 132px) / 4), 289px">
+              <img src="assets/1000008577-720.webp" srcset="assets/1000008577-360.webp 360w, assets/1000008577-480.webp 480w, assets/1000008577-720.webp 720w" sizes="(max-width: 596px) calc(100vw - 36px), (max-width: 760px) 560px, (max-width: 1000px) calc((100vw - 76px) / 2), (max-width: 1287px) calc((100vw - 132px) / 4), 289px" width="735" height="919" loading="lazy" decoding="async" alt="Дбайливе прибирання вітальні: очищення столу та догляд за інтер’єром">
             </picture>
             <div class="service-card-top"><span>01 / ECO CLEANING</span><span aria-hidden="true">✦</span></div><h3>Квартири й будинки</h3><p>Регулярне та генеральне екоприбирання квартир, осель і приватних будинків.</p>
           </article>
           <article class="service-card reveal">
             <picture class="service-card-media">
-              <source type="image/webp" srcset="assets/1000008587-480.webp 480w, assets/1000008587-720.webp 720w" sizes="(max-width: 596px) calc(100vw - 36px), (max-width: 760px) 560px, (max-width: 1000px) calc((100vw - 76px) / 2), (max-width: 1287px) calc((100vw - 132px) / 4), 289px">
-              <img src="assets/1000008587-720.webp" srcset="assets/1000008587-480.webp 480w, assets/1000008587-720.webp 720w" sizes="(max-width: 596px) calc(100vw - 36px), (max-width: 760px) 560px, (max-width: 1000px) calc((100vw - 76px) / 2), (max-width: 1287px) calc((100vw - 132px) / 4), 289px" width="717" height="1024" loading="lazy" decoding="async" alt="Очищення вікон і скла від пилу для прозорого природного світла">
+              <source type="image/webp" srcset="assets/1000008587-360.webp 360w, assets/1000008587-480.webp 480w, assets/1000008587-720.webp 720w" sizes="(max-width: 596px) calc(100vw - 36px), (max-width: 760px) 560px, (max-width: 1000px) calc((100vw - 76px) / 2), (max-width: 1287px) calc((100vw - 132px) / 4), 289px">
+              <img src="assets/1000008587-720.webp" srcset="assets/1000008587-360.webp 360w, assets/1000008587-480.webp 480w, assets/1000008587-720.webp 720w" sizes="(max-width: 596px) calc(100vw - 36px), (max-width: 760px) 560px, (max-width: 1000px) calc((100vw - 76px) / 2), (max-width: 1287px) calc((100vw - 132px) / 4), 289px" width="717" height="1024" loading="lazy" decoding="async" alt="Очищення вікон і скла від пилу для прозорого природного світла">
             </picture>
             <div class="service-card-top"><span>02 / WINDOWS & GLASS</span><span aria-hidden="true">✦</span></div><h3>Вікна та скло</h3><p>Миття вікон, панорамного скління, душових кабін і дзеркал.</p>
           </article>
           <article class="service-card reveal">
             <picture class="service-card-media">
-              <source type="image/webp" srcset="assets/1000008581-480.webp 480w, assets/1000008581-720.webp 720w" sizes="(max-width: 596px) calc(100vw - 36px), (max-width: 760px) 560px, (max-width: 1000px) calc((100vw - 76px) / 2), (max-width: 1287px) calc((100vw - 132px) / 4), 289px">
-              <img src="assets/1000008581-720.webp" srcset="assets/1000008581-480.webp 480w, assets/1000008581-720.webp 720w" sizes="(max-width: 596px) calc(100vw - 36px), (max-width: 760px) 560px, (max-width: 1000px) calc((100vw - 76px) / 2), (max-width: 1287px) calc((100vw - 132px) / 4), 289px" width="736" height="981" loading="lazy" decoding="async" alt="Професійне очищення килима екстрактором Kärcher">
+              <source type="image/webp" srcset="assets/1000008581-360.webp 360w, assets/1000008581-480.webp 480w, assets/1000008581-720.webp 720w" sizes="(max-width: 596px) calc(100vw - 36px), (max-width: 760px) 560px, (max-width: 1000px) calc((100vw - 76px) / 2), (max-width: 1287px) calc((100vw - 132px) / 4), 289px">
+              <img src="assets/1000008581-720.webp" srcset="assets/1000008581-360.webp 360w, assets/1000008581-480.webp 480w, assets/1000008581-720.webp 720w" sizes="(max-width: 596px) calc(100vw - 36px), (max-width: 760px) 560px, (max-width: 1000px) calc((100vw - 76px) / 2), (max-width: 1287px) calc((100vw - 132px) / 4), 289px" width="736" height="981" loading="lazy" decoding="async" alt="Професійне очищення килима екстрактором Kärcher">
             </picture>
             <div class="service-card-top"><span>03 / TEXTILE CARE</span><span aria-hidden="true">✦</span></div><h3>Килими та текстиль</h3><p>Екстракторне очищення килимів Kärcher і делікатний догляд за текстилем.</p>
           </article>
