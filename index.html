@@ -14,8 +14,8 @@
 <meta property="og:image:alt" content="Архітектура преміального цифрового простору Aura">
 <link rel="preload" as="image" href="assets/IMG_0934-800.webp" fetchpriority="high" media="(max-width: 600px)">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Manrope:wght@400;500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet"></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Manrope:wght@400;500;700&display=optional" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Manrope:wght@400;500;700&display=optional" rel="stylesheet"></noscript>
 <style>
 :root{--ink:#111318;--paper:#f1eee7;--chalk:#faf9f6;--blue:#8eb6cb;--display:"Cormorant Garamond",Georgia,serif;--sans:"Manrope",Arial,sans-serif;--ease:cubic-bezier(.22,.61,.36,1)}
 *{box-sizing:border-box}
@@ -31,8 +31,8 @@ h1,h2,h3{font-family:var(--display);font-weight:500}
 .eyebrow{font-size:10px;font-weight:700;letter-spacing:.19em;text-transform:uppercase}
 .skip{position:fixed;z-index:100;left:12px;top:12px;padding:10px 14px;background:var(--chalk);transform:translateY(-150%)}
 .skip:focus{transform:none}
-.loader{position:fixed;z-index:200;inset:0;display:grid;place-items:center;background:var(--ink);color:var(--chalk);transition:opacity .8s var(--ease),visibility .8s}
-.loader.done{opacity:0;visibility:hidden}
+.loader{position:fixed;z-index:200;inset:0;display:grid;place-items:center;background:var(--ink);color:var(--chalk);transition:opacity .8s var(--ease)}
+.loader.done{opacity:0;pointer-events:none}
 .loader-mark{font-family:var(--display);font-size:38px;letter-spacing:.12em}
 .loader-line{width:180px;height:1px;margin-top:18px;background:rgba(255,255,255,.18);overflow:hidden}
 .loader-line::after{content:"";display:block;width:45%;height:100%;background:var(--chalk);animation:load 1.2s var(--ease) infinite}
@@ -51,18 +51,18 @@ h1,h2,h3{font-family:var(--display);font-weight:500}
 .menu span,.menu::after{content:"";display:block;position:absolute;width:25px;height:1px;background:currentColor;transition:transform .25s var(--ease)}
 .menu span{transform:translateY(-4px)}
 .menu::after{transform:translateY(4px)}
-.hero{min-height:100svh;position:relative;display:grid;align-items:end;overflow:hidden;background:#101319;color:var(--chalk)}
+.hero{min-height:100svh;min-height:100dvh;position:relative;display:grid;align-items:end;overflow:hidden;background:#101319;color:var(--chalk)}
 .hero-media{position:absolute;inset:0}
 .hero-media picture{display:block;width:100%;height:100%}
 .hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,10,14,.78),rgba(8,10,14,.12) 68%),linear-gradient(0deg,rgba(8,10,14,.58),transparent 50%)}
 .hero-media img{object-position:center 55%;animation:heroIn 1.8s var(--ease) both}
-@keyframes heroIn{from{transform:scale(1.07);filter:saturate(.7)}to{transform:scale(1);filter:saturate(1)}}
+@keyframes heroIn{from{transform:scale(1.07)}to{transform:scale(1)}}
 .hero-inner{position:relative;z-index:2;padding:170px 0 64px}
 .hero h1{max-width:900px;margin:18px 0 24px;font-size:clamp(72px,10.5vw,156px);line-height:.77;letter-spacing:-.055em}
 .hero h1 em{display:block;color:var(--blue);font-style:italic}
 .hero-foot{display:flex;align-items:end;justify-content:space-between;gap:30px}
 .hero-lead{max-width:510px;margin:0;color:rgba(255,255,255,.78)}
-.cta{display:inline-flex;align-items:center;justify-content:space-between;gap:42px;min-height:54px;padding:0 22px;border:1px solid currentColor;font-size:9px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;transition:.35s var(--ease)}
+.cta{display:inline-flex;align-items:center;justify-content:space-between;gap:42px;min-height:54px;padding:0 22px;border:1px solid currentColor;font-size:9px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;transition:transform .35s var(--ease),opacity .35s var(--ease)}
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
 .reveal.visible{opacity:1;transform:none}
 @media(max-width:900px){
