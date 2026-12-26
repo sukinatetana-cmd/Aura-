@@ -1,7 +1,7 @@
 const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
 window.addEventListener("load",()=>setTimeout(()=>{$(".loader")?.classList.add("done");document.body.classList.remove("loading")},350));
 const menu=$(".menu"),nav=$(".nav-links");
-const setMenuOpen=open=>{nav?.classList.toggle("open",open);menu?.setAttribute("aria-expanded",String(open));menu?.setAttribute("aria-label",open?"Закрити меню":"Відкрити меню");if(menu)menu.textContent=open?"×":"Меню";document.body.classList.toggle("menu-open",open)};
+const setMenuOpen=open=>{nav?.classList.toggle("open",open);menu?.setAttribute("aria-expanded",String(open));menu?.setAttribute("aria-label",open?"Закрити меню":"Відкрити меню");document.body.classList.toggle("menu-open",open)};
 menu?.addEventListener("click",()=>setMenuOpen(menu.getAttribute("aria-expanded")!=="true"));
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&menu?.getAttribute("aria-expanded")==="true"){setMenuOpen(false);menu.focus()}});
 menu?.closest(".nav")?.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>setMenuOpen(false)));
