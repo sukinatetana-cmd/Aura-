@@ -275,7 +275,9 @@ body.loading{overflow:hidden}img{display:block;width:100%;height:100%;object-fit
 }
 
 .footer{background:var(--ink);color:var(--chalk)}
-.footer-phone{border-bottom-color:currentColor}
+.footer{padding:16px 0}
+.footer-grid{row-gap:8px}
+.footer-phone{font:700 10px/1.5 var(--sans);letter-spacing:.19em;text-transform:uppercase;border-bottom:0}
 
 .page-hero{height:310px;min-height:0;padding:112px 0 0}
 .investment-hero{padding-bottom:0}
