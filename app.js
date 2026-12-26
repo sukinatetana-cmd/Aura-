@@ -1,5 +1,7 @@
 const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
-window.addEventListener("load",()=>setTimeout(()=>{$(".loader")?.classList.add("done");document.body.classList.remove("loading")},350));
+const hideLoader=()=>{$(".loader")?.classList.add("done");document.body.classList.remove("loading")};
+const heroImage=$(".hero-media img");
+if(heroImage&&matchMedia("(max-width:600px)").matches){if(!heroImage.complete){heroImage.addEventListener("load",hideLoader,{once:true});heroImage.addEventListener("error",hideLoader,{once:true})}else hideLoader()}else window.addEventListener("load",()=>setTimeout(hideLoader,350));
 const menu=$(".menu"),nav=$(".nav-links");
 const setMenuOpen=open=>{nav?.classList.toggle("open",open);menu?.setAttribute("aria-expanded",String(open));menu?.setAttribute("aria-label",open?"Закрити меню":"Відкрити меню");document.body.classList.toggle("menu-open",open)};
 menu?.addEventListener("click",()=>setMenuOpen(menu.getAttribute("aria-expanded")!=="true"));
