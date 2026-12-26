@@ -7,6 +7,8 @@ Static, multi-page website for Aura Digital Asset Studio. The site uses semantic
 - `index.html` — studio homepage, service directions, journal preview and services.
 - `about.html` — studio philosophy, engineering standards and migration approach.
 - `blog.html` — journal articles.
+- `invest.html` — service scope, redesign and domain migration details.
+- `articles/` — individual journal articles with Article structured data.
 
 ## Local preview
 
