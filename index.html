@@ -12,9 +12,74 @@
 <meta property="og:url" content="https://aura.cx.ua/">
 <meta property="og:image" content="https://aura.cx.ua/assets/IMG_0934.webp">
 <meta property="og:image:alt" content="Архітектура преміального цифрового простору Aura">
+<link rel="preload" as="image" href="assets/IMG_0934-800.webp" fetchpriority="high" media="(max-width: 600px)">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261226f">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Manrope:wght@400;500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet"></noscript>
+<style>
+:root{--ink:#111318;--paper:#f1eee7;--chalk:#faf9f6;--blue:#8eb6cb;--display:"Cormorant Garamond",Georgia,serif;--sans:"Manrope",Arial,sans-serif;--ease:cubic-bezier(.22,.61,.36,1)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+body.loading{overflow:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+h1,h2,h3,p{margin-top:0}
+h1,h2,h3{font-family:var(--display);font-weight:500}
+.shell{width:min(1380px,calc(100% - 64px));margin-inline:auto}
+.eyebrow{font-size:10px;font-weight:700;letter-spacing:.19em;text-transform:uppercase}
+.skip{position:fixed;z-index:100;left:12px;top:12px;padding:10px 14px;background:var(--chalk);transform:translateY(-150%)}
+.skip:focus{transform:none}
+.loader{position:fixed;z-index:200;inset:0;display:grid;place-items:center;background:var(--ink);color:var(--chalk);transition:opacity .8s var(--ease),visibility .8s}
+.loader.done{opacity:0;visibility:hidden}
+.loader-mark{font-family:var(--display);font-size:38px;letter-spacing:.12em}
+.loader-line{width:180px;height:1px;margin-top:18px;background:rgba(255,255,255,.18);overflow:hidden}
+.loader-line::after{content:"";display:block;width:45%;height:100%;background:var(--chalk);animation:load 1.2s var(--ease) infinite}
+@keyframes load{from{transform:translateX(-100%)}to{transform:translateX(320%)}}
+.header{position:absolute;z-index:20;inset:0 0 auto;color:var(--chalk)}
+.nav{height:92px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:32px;align-items:center;border-bottom:1px solid rgba(255,255,255,.22)}
+.brand{display:flex;align-items:center;gap:11px}
+.brand-mark{width:36px;height:36px;display:grid;place-items:center;flex:none}
+.brand-mark svg{display:block;width:36px;height:36px;color:currentColor}
+.brand-name strong{display:block;font-size:11px;letter-spacing:.16em}
+.brand-name small{display:block;margin-top:2px;font-size:7px;letter-spacing:.15em;text-transform:uppercase}
+.nav-content{display:contents}
+.nav-links{display:none;justify-self:center;gap:clamp(18px,2.4vw,32px);list-style:none;margin:0;padding:0}
+.nav-links a{font-size:9px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+.menu{position:relative;display:grid;place-items:center;justify-self:end;width:44px;height:44px;padding:0;border:0;background:transparent;color:currentColor;cursor:pointer}
+.menu span,.menu::after{content:"";display:block;position:absolute;width:25px;height:1px;background:currentColor;transition:transform .25s var(--ease)}
+.menu span{transform:translateY(-4px)}
+.menu::after{transform:translateY(4px)}
+.hero{min-height:100svh;position:relative;display:grid;align-items:end;overflow:hidden;background:#101319;color:var(--chalk)}
+.hero-media{position:absolute;inset:0}
+.hero-media picture{display:block;width:100%;height:100%}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,10,14,.78),rgba(8,10,14,.12) 68%),linear-gradient(0deg,rgba(8,10,14,.58),transparent 50%)}
+.hero-media img{object-position:center 55%;animation:heroIn 1.8s var(--ease) both}
+@keyframes heroIn{from{transform:scale(1.07);filter:saturate(.7)}to{transform:scale(1);filter:saturate(1)}}
+.hero-inner{position:relative;z-index:2;padding:170px 0 64px}
+.hero h1{max-width:900px;margin:18px 0 24px;font-size:clamp(72px,10.5vw,156px);line-height:.77;letter-spacing:-.055em}
+.hero h1 em{display:block;color:var(--blue);font-style:italic}
+.hero-foot{display:flex;align-items:end;justify-content:space-between;gap:30px}
+.hero-lead{max-width:510px;margin:0;color:rgba(255,255,255,.78)}
+.cta{display:inline-flex;align-items:center;justify-content:space-between;gap:42px;min-height:54px;padding:0 22px;border:1px solid currentColor;font-size:9px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;transition:.35s var(--ease)}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal.visible{opacity:1;transform:none}
+@media(max-width:900px){
+  .shell{width:min(100% - 36px,1380px)}
+  .nav{height:72px;grid-template-columns:1fr auto;gap:20px}
+  .nav-links{display:none}
+  .hero-inner{padding-bottom:36px}
+  .hero h1{font-size:clamp(58px,18vw,92px)}
+  .hero-foot{align-items:start;flex-direction:column}
+}
+@media(max-width:600px){
+  .hero h1{font-size:clamp(54px,17vw,78px)}
+  .hero-lead{font-size:14px}
+}
+</style>
+<link rel="preload" as="style" href="styles.css?v=20261226f" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="styles.css?v=20261226f"></noscript>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[{"@type":"ProfessionalService","@id":"https://aura.cx.ua/#studio","name":"Aura Digital Asset Studio","url":"https://aura.cx.ua/","telephone":"+380632805829","areaServed":["Україна","Worldwide"],"description":"Дизайн і розробка цифрових продуктів для технологічних, медичних, beauty та retail-брендів.","hasOfferCatalog":{"@type":"OfferCatalog","name":"Напрями Aura","itemListElement":[{"@type":"OfferCatalog","name":"Health-tech і розумні пристрої"},{"@type":"OfferCatalog","name":"Преміальний рітейл і fashion-технології"},{"@type":"OfferCatalog","name":"Студії краси та beauty-креатив"},{"@type":"OfferCatalog","name":"Культурні простори"},{"@type":"OfferCatalog","name":"Медичні інтер'єри та digital-клініки"},{"@type":"OfferCatalog","name":"Експертні портрети"},{"@type":"OfferCatalog","name":"Редизайн і міграція домену"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Головна","item":"https://aura.cx.ua/"}]}]}
 </script>
@@ -27,7 +92,7 @@
 </nav></header>
 <main id="main">
 <section class="hero">
-<div class="hero-media"><img src="assets/IMG_0934.webp" alt="Архітектура преміального цифрового простору" width="800" height="1401" fetchpriority="high"></div>
+<div class="hero-media"><picture><source media="(max-width: 600px)" srcset="assets/IMG_0934-800.webp"><img src="assets/IMG_0934.webp" alt="Архітектура преміального цифрового простору" width="731" height="1280" fetchpriority="high" loading="eager"></picture></div>
 <div class="shell hero-inner"><div class="hero-inner-core reveal">
 <span class="eyebrow">Digital experience / Beauty / Future</span><h1>Дизайн <em>майбутнього</em></h1>
 <div class="hero-foot"><p class="hero-lead">Створюємо точні цифрові активи для брендів, що мислять на крок вперед: швидкі, стильні та технологічно стійкі.</p><a class="cta" href="#services">Розпочати проєкт <span>↗</span></a></div>
@@ -35,23 +100,23 @@
 <section class="section color-triples"><div class="shell">
 <div class="section-head reveal"><div><span class="eyebrow">01 / Directions</span><h2>Візуальні системи для окремих світів.</h2></div><p>Кожен напрямок поєднує архітектуру контенту, емоційний ритм і вимірювану швидкість.</p></div>
 <div class="triple reveal" data-color="cool">
-<article class="triple-card" data-color-group="cool"><img src="assets/IMG_0936-800.webp" alt="Інтерфейс цифрового моніторингу здоров'я для Health-tech сервісу" loading="lazy" width="800" height="1191"><div class="triple-info"><span class="eyebrow">Health / Fitness</span><h3><a href="blog.html#performance">Health-tech</a></h3><p>Зрозумілі кабінети, трекінг і медичні візуальні системи.</p></div></article>
-<article class="triple-card" data-color-group="cool"><img src="assets/IMG_0938-800.webp" alt="Розумний носимий пристрій і цифровий інтерфейс у синій гамі" loading="lazy" width="800" height="1422"><div class="triple-info"><span class="eyebrow">Wearables / IoT</span><h3><a href="blog.html#editorial">Розумні пристрої</a></h3><p>Лендінги та digital-продукти для нових технологічних пристроїв.</p></div></article>
+<article class="triple-card" data-color-group="cool"><img src="assets/IMG_0936-800.webp" alt="Інтерфейс цифрового моніторингу здоров'я для Health-tech сервісу" loading="lazy" width="736" height="1097"><div class="triple-info"><span class="eyebrow">Health / Fitness</span><h3><a href="blog.html#performance">Health-tech</a></h3><p>Зрозумілі кабінети, трекінг і медичні візуальні системи.</p></div></article>
+<article class="triple-card" data-color-group="cool"><img src="assets/IMG_0938-800.webp" alt="Розумний носимий пристрій і цифровий інтерфейс у синій гамі" loading="lazy" width="676" height="1200"><div class="triple-info"><span class="eyebrow">Wearables / IoT</span><h3><a href="blog.html#editorial">Розумні пристрої</a></h3><p>Лендінги та digital-продукти для нових технологічних пристроїв.</p></div></article>
 </div>
 <div class="triple reveal" data-color="warm">
-<article class="triple-card featured" data-color-group="warm"><img src="assets/IMG_0940-800.webp" alt="Інтер'єр преміального технологічного рітейлу у теплій нейтральній гамі" loading="lazy" width="800" height="1000"><div class="triple-info"><span class="eyebrow">Retail / Interior</span><h3><a href="blog.html#editorial">Преміальний рітейл</a></h3><p>Бутики, флагманські простори, каталог і бронювання.</p></div></article>
-<article class="triple-card" data-color-group="warm"><img src="assets/IMG_0941-800.webp" alt="Цифровий гардероб і fashion-технології у бежево-золотій гамі" loading="lazy" width="800" height="1015"><div class="triple-info"><span class="eyebrow">Smart / Fashion</span><h3><a href="blog.html#editorial">Fashion-технології</a></h3><p>Дизайн, конфігуратори, digital-каталоги та віртуальні примірки.</p></div></article>
-<article class="triple-card" data-color-group="warm"><img src="assets/IMG_0942-800.webp" alt="Світлий інтер'єр студії краси для beauty-процедур" loading="lazy" width="800" height="1000"><div class="triple-info"><span class="eyebrow">Beauty / Studio</span><h3><a href="blog.html#editorial">Студії краси</a></h3><p>Запис, послуги, команда та візуальна репутація бренду.</p></div></article>
+<article class="triple-card featured" data-color-group="warm"><img src="assets/IMG_0940-800.webp" alt="Інтер'єр преміального технологічного рітейлу у теплій нейтральній гамі" loading="lazy" width="736" height="920"><div class="triple-info"><span class="eyebrow">Retail / Interior</span><h3><a href="blog.html#editorial">Преміальний рітейл</a></h3><p>Бутики, флагманські простори, каталог і бронювання.</p></div></article>
+<article class="triple-card" data-color-group="warm"><img src="assets/IMG_0941-800.webp" alt="Цифровий гардероб і fashion-технології у бежево-золотій гамі" loading="lazy" width="736" height="934"><div class="triple-info"><span class="eyebrow">Smart / Fashion</span><h3><a href="blog.html#editorial">Fashion-технології</a></h3><p>Дизайн, конфігуратори, digital-каталоги та віртуальні примірки.</p></div></article>
+<article class="triple-card" data-color-group="warm"><img src="assets/IMG_0942-800.webp" alt="Світлий інтер'єр студії краси для beauty-процедур" loading="lazy" width="736" height="920"><div class="triple-info"><span class="eyebrow">Beauty / Studio</span><h3><a href="blog.html#editorial">Студії краси</a></h3><p>Запис, послуги, команда та візуальна репутація бренду.</p></div></article>
 </div>
 <div class="triple reveal" data-color="wine">
-<article class="triple-card featured" data-color-group="wine"><img src="assets/IMG_0943-800.webp" alt="Архітектурна інсталяція культурного простору у бордовій і металевій гамі" loading="lazy" width="800" height="1425"><div class="triple-info"><span class="eyebrow">Architecture / Art</span><h3><a href="blog.html#editorial">Культурні простори</a></h3><p>Виставки, брендингові локації та editorial-платформи.</p></div></article>
-<article class="triple-card" data-color-group="wine"><img src="assets/IMG_0944-800.webp" alt="Концептуальний інтер'єр преміального готельно-ресторанного простору" loading="lazy" width="800" height="1422"><div class="triple-info"><span class="eyebrow">Hospitality / Gallery</span><h3><a href="blog.html#editorial">Premium hospitality</a></h3><p>Бутики, галереї, ресторани та досвід високого рівня.</p></div></article>
-<article class="triple-card" data-color-group="wine"><img src="assets/IMG_0945-800.webp" alt="Глянцева beauty-кампанія з бордовим рідким акцентом" loading="lazy" width="800" height="1200"><div class="triple-info"><span class="eyebrow">Beauty / Campaign</span><h3><a href="blog.html#editorial">Beauty-креатив</a></h3><p>Кампанії, продуктові сайти й преміальна візуальна комунікація.</p></div></article>
+<article class="triple-card featured" data-color-group="wine"><img src="assets/IMG_0943-800.webp" alt="Архітектурна інсталяція культурного простору у бордовій і металевій гамі" loading="lazy" width="673" height="1200"><div class="triple-info"><span class="eyebrow">Architecture / Art</span><h3><a href="blog.html#editorial">Культурні простори</a></h3><p>Виставки, брендингові локації та editorial-платформи.</p></div></article>
+<article class="triple-card" data-color-group="wine"><img src="assets/IMG_0944-800.webp" alt="Концептуальний інтер'єр преміального готельно-ресторанного простору" loading="lazy" width="675" height="1200"><div class="triple-info"><span class="eyebrow">Hospitality / Gallery</span><h3><a href="blog.html#editorial">Premium hospitality</a></h3><p>Бутики, галереї, ресторани та досвід високого рівня.</p></div></article>
+<article class="triple-card" data-color-group="wine"><img src="assets/IMG_0945-800.webp" alt="Глянцева beauty-кампанія з бордовим рідким акцентом" loading="lazy" width="736" height="1104"><div class="triple-info"><span class="eyebrow">Beauty / Campaign</span><h3><a href="blog.html#editorial">Beauty-креатив</a></h3><p>Кампанії, продуктові сайти й преміальна візуальна комунікація.</p></div></article>
 </div>
 <div class="triple reveal" data-color="neutral">
-<article class="triple-card featured" data-color-group="neutral"><img src="assets/IMG_0946-800.webp" alt="Світлий медичний інтер'єр сучасної стоматологічної клініки" loading="lazy" width="800" height="1422"><div class="triple-info"><span class="eyebrow">Dental / Clinic</span><h3><a href="invest.html">Медичні інтер'єри</a></h3><p>Лікарні, клініки, стоматологія та довірчі контактні точки.</p></div></article>
-<article class="triple-card" data-color-group="neutral"><img src="assets/IMG_0947-800.webp" alt="Сучасне стоматологічне крісло в інтер'єрі digital-клініки" loading="lazy" width="800" height="1200"><div class="triple-info"><span class="eyebrow">Medtech / Dental</span><h3><a href="invest.html">Digital-клініки</a></h3><p>Кабінети, сервісне онлайн-бронювання та спеціалізована презентація.</p></div></article>
-<article class="triple-card" data-color-group="neutral"><img src="assets/IMG_0948-800.webp" alt="Лікар-фахівець у сучасній цифровій клініці" loading="lazy" width="800" height="1200"><div class="triple-info"><span class="eyebrow">Professional / Expert</span><h3><a href="invest.html">Експертні портрети</a></h3><p>Персональні сайти, спікери, практики та професійні студії.</p></div></article>
+<article class="triple-card featured" data-color-group="neutral"><img src="assets/IMG_0946-800.webp" alt="Світлий медичний інтер'єр сучасної стоматологічної клініки" loading="lazy" width="675" height="1200"><div class="triple-info"><span class="eyebrow">Dental / Clinic</span><h3><a href="invest.html">Медичні інтер'єри</a></h3><p>Лікарні, клініки, стоматологія та довірчі контактні точки.</p></div></article>
+<article class="triple-card" data-color-group="neutral"><img src="assets/IMG_0947-800.webp" alt="Сучасне стоматологічне крісло в інтер'єрі digital-клініки" loading="lazy" width="736" height="1104"><div class="triple-info"><span class="eyebrow">Medtech / Dental</span><h3><a href="invest.html">Digital-клініки</a></h3><p>Кабінети, сервісне онлайн-бронювання та спеціалізована презентація.</p></div></article>
+<article class="triple-card" data-color-group="neutral"><img src="assets/IMG_0948-800.webp" alt="Лікар-фахівець у сучасній цифровій клініці" loading="lazy" width="736" height="1104"><div class="triple-info"><span class="eyebrow">Professional / Expert</span><h3><a href="invest.html">Експертні портрети</a></h3><p>Персональні сайти, спікери, практики та професійні студії.</p></div></article>
 </div>
 </div></section>
 <section class="section journal-wrap" id="journal"><div class="shell">
