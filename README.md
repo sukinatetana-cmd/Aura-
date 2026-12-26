@@ -12,4 +12,4 @@ Static, multi-page website for Aura Digital Asset Studio. The site uses semantic
 
 Run `python3 -m http.server 4173` from the repository root and open http://localhost:4173/.
 
-The `assets/` directory contains optimized WebP photographs and replaceable, color-grouped SVG placeholders. The domain is configured by the root `CNAME` file.
+The `assets/` directory contains the optimized WebP photographs used across the site. The domain is configured by the root `CNAME` file.
