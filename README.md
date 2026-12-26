@@ -1,21 +1,15 @@
-# Aura Luxury Cleaning
+# Aura Digital Asset Studio
 
-Статичний сайт Aura Luxury Cleaning для екоприбирання квартир, будинків, вікон і текстилю у Кременчуці, Власівці та Горішніх Плавнях. Візуальна система використовує теплі кремові секції, графітові акценти, золото, Playfair Display і Manrope.
+Static, multi-page website for Aura Digital Asset Studio. The site uses semantic HTML, shared CSS and lightweight JavaScript, and is published from the root of the `main` branch on GitHub Pages at https://aura.cx.ua/.
 
-## Перегляд і публікація
+## Pages
 
-Сайт працює як статичний GitHub Pages-проєкт: відкрийте `index.html` у браузері або публікуйте корінь гілки `main` через **Settings → Pages → Deploy from a branch → main → /(root)**. Зміни у `main` публікуються автоматично після завершення збірки GitHub Pages.
+- `index.html` — studio homepage, service directions, journal preview and services.
+- `about.html` — studio philosophy, engineering standards and migration approach.
+- `blog.html` — journal articles.
 
-## Медіа та швидкодія
+## Local preview
 
-- Hero використовує локальний беззвучний MP4-фрагмент тривалістю 10 секунд (720p, 24 fps) і WebP-постер. Відео стисло з 8,4 МБ до приблизно 1,1 МБ, завантажується після основного вмісту та не відтворюється за `prefers-reduced-motion` або режиму економії трафіку.
-- Фото послуг використовують адаптивні WebP-варіанти 480/720 px з явними розмірами та `sizes`; у репозиторії залишені лише формати, на які посилається сторінка.
-- Логотип зафіксований у шапці; постер завантажується пріоритетно. Інші фото мають `loading="lazy"` та `decoding="async"`.
+Run `python3 -m http.server 4173` from the repository root and open http://localhost:4173/.
 
-## Послуги та заявки
-
-Є калькулятор площі, пакети послуг, Hagleitner ECO, догляд Kärcher і парогенератор. Форма запиту надсилається через Formspree `https://formspree.io/f/mqpbqynk`; калькулятор підставляє тип і площу у форму. Доступні телефон `tel:+380632805829`, Telegram і Viber `+38 063 280 58 29`.
-
-## Хостинг і перевірка
-
-GitHub Pages публікує корінь гілки `main`; `CNAME` містить `aura.cx.ua`. Для локального перегляду виконайте `python3 -m http.server 4173` у корені проєкту й відкрийте `http://localhost:4173/`. Після деплою перевірте Core Web Vitals і Lighthouse/PageSpeed Insights на production URL: оцінки продуктивності залежать від мережі, пристрою та сторонніх шрифтів і не можуть бути гарантовані самим кодом.
+The `assets/` directory contains optimized WebP photographs and replaceable, color-grouped SVG placeholders. The domain is configured by the root `CNAME` file.
